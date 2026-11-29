@@ -18,3 +18,5 @@ bodyweight_squat,Bodyweight squat,Bodyweight,bodyweight,reps,Quadriceps; Glutes,
 chest_supported_dumbbell_row,Chest-supported dumbbell row,Dumbbells and incline bench,per_dumbbell,reps,Upper back; Latissimus dorsi,Biceps; Posterior deltoids
 chest_supported_dumbbell_reverse_fly,Chest-supported dumbbell reverse fly,Dumbbells and incline bench,per_dumbbell,reps,Posterior deltoids,Rhomboids; Middle trapezius
 lying_dumbbell_triceps_extension,Lying dumbbell triceps extension,Dumbbells and bench,per_dumbbell,reps,Triceps,Forearm stabilizers
+bird_dog,Bird dog,Bodyweight,bodyweight,reps,Core; Spinal erectors,Glutes; Shoulder stabilizers
+dumbbell_shrug,Dumbbell shrug,Dumbbells,per_dumbbell,reps,Upper trapezius,Levator scapulae; Grip
