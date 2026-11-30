@@ -220,7 +220,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-11-29,20261129-01,flat_dumbbell_bench_press,1,both,40,12,,,moderate-hard,,Overall exercise effort
 2026-11-29,20261129-01,flat_dumbbell_bench_press,2,both,40,12,,,moderate-hard,,Overall exercise effort
 2026-11-29,20261129-01,chest_supported_dumbbell_row,1,both,45,12,,,moderate,,Overall exercise effort
-2026-11-29,20261129-01,chest_supported_dumbbell_row,2,both,45,12,,,moderate,,Overall exercise effort
+2026-11-29,20261129-01,chest_supported_dumbbell_row,2,both,45,12,,,moderate,,Overall exercise effort; Deliberately limited to two sets after increasing weight to assess next-day back response; no discomfort during rows
 2026-11-29,20261129-01,seated_dumbbell_shoulder_press,1,both,25,12,,,moderate,,User considering increasing weight next time
 2026-11-29,20261129-01,seated_dumbbell_shoulder_press,2,both,25,12,,,moderate,,User considering increasing weight next time
 2026-11-29,20261129-01,seated_hammer_curl,1,both,22.5,12,,,moderate-hard,,Overall exercise effort
@@ -232,4 +232,4 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-11-29,20261129-01,suitcase_carry,1,left,40,,45,,,,Per-side interpretation follows prescribed workout
 2026-11-29,20261129-01,suitcase_carry,1,right,40,,45,,,,Per-side interpretation follows prescribed workout
 2026-11-29,20261129-01,suitcase_carry,2,left,40,,45,,,,Per-side interpretation follows prescribed workout
-2026-11-29,20261129-01,suitcase_carry,2,right,40,,45,,,,Per-side interpretation follows prescribed workout
+2026-11-29,20261129-01,suitcase_carry,2,right,40,,45,,,,Per-side interpretation follows prescribed workout; User reported lower back felt good and felt good overall throughout workout
