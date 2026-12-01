@@ -238,7 +238,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-01,20261201-01,bodyweight_squat,3,both,,12,,,,,
 2026-12-01,20261201-01,bodyweight_squat,4,both,,12,,,,,
 2026-12-01,20261201-01,bodyweight_squat,5,both,,12,,,,,
-2026-12-01,20261201-01,incline_dumbbell_bench_press,1,both,35,12,,,moderate,,
+2026-12-01,20261201-01,incline_dumbbell_bench_press,1,both,35,12,,,moderate,,25 degree incline confirmed
 2026-12-01,20261201-01,incline_dumbbell_bench_press,2,both,35,12,,,moderate,,
 2026-12-01,20261201-01,incline_dumbbell_bench_press,3,both,35,11,,,moderate,,Reported 11.5 reps; 11 complete plus one partial; overall exercise effort
 2026-12-01,20261201-01,chest_supported_dumbbell_row,1,both,45,12,,,moderate,,
@@ -249,6 +249,6 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-01,20261201-01,dumbbell_curl,1,both,22.5,12,,,moderate-hard,,Standing supinated curls
 2026-12-01,20261201-01,dumbbell_curl,2,both,22.5,12,,,moderate-hard,,User described overall effort as moderate to a bit tough
 2026-12-01,20261201-01,lying_dumbbell_triceps_extension,1,both,15,12,,,moderate,,
-2026-12-01,20261201-01,lying_dumbbell_triceps_extension,2,both,15,12,,,moderate,,
+2026-12-01,20261201-01,lying_dumbbell_triceps_extension,2,both,15,12,,,moderate,,Could have performed a third set but deliberately limited to two due to soreness after first session on November 27; assessing recovery
 2026-12-01,20261201-01,farmer_carry,1,both,45,,45,,moderate,,
-2026-12-01,20261201-01,farmer_carry,2,both,45,,45,,moderate,,Left grip tough at end
+2026-12-01,20261201-01,farmer_carry,2,both,45,,45,,moderate,,Left grip tough at end; Lower back felt great throughout workout
