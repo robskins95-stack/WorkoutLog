@@ -71,3 +71,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-03: Established mandatory post-workout review and update workflow; prescription targets unchanged.
 - 2026-12-03: Recorded exact adjustable dumbbell weight settings and progression constraints; existing working targets unchanged.
 - 2026-12-03: Logged Workout A and previously reported December 2 core session. Updated A targets for bench, rows, shoulder press and lateral raises; retained other established loads and made shrugs conditional due to reported shaking. B targets unchanged. No December 3 core work or back-status report assumed.
+- 2026-12-03: Post-workout follow-up confirmed back felt great and no issues anywhere; retain current targets and prior conditional shrug guidance. No additional core work reported.
