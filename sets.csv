@@ -256,3 +256,31 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-01,20261201-01,dead_bug,2,both,,12,,,,,Completed later in evening; 12 reps reported
 2026-12-01,20261201-01,bird_dog,1,both,,12,,,,,Completed later in evening; 12 reps reported
 2026-12-01,20261201-01,bird_dog,2,both,,12,,,,,Completed later in evening; 12 reps reported
+2026-12-02,20261202-01,dead_bug,1,both,,12,,,,,Previously reported standalone core session; 12 reps reported per set
+2026-12-02,20261202-01,dead_bug,2,both,,12,,,,,Previously reported standalone core session; 12 reps reported per set
+2026-12-02,20261202-01,bird_dog,1,both,,12,,,,,Previously reported standalone core session; 12 reps reported per set; per-side counting convention not specified
+2026-12-02,20261202-01,bird_dog,2,both,,12,,,,,Previously reported standalone core session; 12 reps reported per set; per-side counting convention not specified
+2026-12-03,20261203-01,bodyweight_squat,1,both,,12,,,,,
+2026-12-03,20261203-01,bodyweight_squat,2,both,,12,,,,,
+2026-12-03,20261203-01,bodyweight_squat,3,both,,12,,,,,
+2026-12-03,20261203-01,bodyweight_squat,4,both,,12,,,,,
+2026-12-03,20261203-01,bodyweight_squat,5,both,,12,,,,,
+2026-12-03,20261203-01,flat_dumbbell_bench_press,1,both,40,12,,,moderate-hard,,
+2026-12-03,20261203-01,flat_dumbbell_bench_press,2,both,40,12,,,moderate-hard,,
+2026-12-03,20261203-01,flat_dumbbell_bench_press,3,both,40,12,,,moderate-hard,,Overall exercise effort; first logged 3 x 12 at 40 lb
+2026-12-03,20261203-01,chest_supported_dumbbell_row,1,both,45,12,,,moderate,,
+2026-12-03,20261203-01,chest_supported_dumbbell_row,2,both,45,12,,,moderate,,
+2026-12-03,20261203-01,chest_supported_dumbbell_row,3,both,45,12,,,moderate,,Overall exercise effort
+2026-12-03,20261203-01,seated_dumbbell_shoulder_press,1,both,30,12,,,moderate-hard,,
+2026-12-03,20261203-01,seated_dumbbell_shoulder_press,2,both,30,9,,,moderate-hard,,Overall exercise effort; increased from 25 lb
+2026-12-03,20261203-01,seated_hammer_curl,1,both,22.5,12,,,hard,,
+2026-12-03,20261203-01,seated_hammer_curl,2,both,22.5,12,,,hard,,Overall exercise effort
+2026-12-03,20261203-01,dumbbell_lateral_raise,1,both,10,12,,,easy-moderate,,
+2026-12-03,20261203-01,dumbbell_lateral_raise,2,both,10,12,,,easy-moderate,,
+2026-12-03,20261203-01,dumbbell_lateral_raise,3,both,10,12,,,easy-moderate,,Seated; overall exercise effort
+2026-12-03,20261203-01,dumbbell_shrug,1,both,35,12,,,moderate,,
+2026-12-03,20261203-01,dumbbell_shrug,2,both,35,12,,,moderate,,"Overall exercise effort; user reported head and upper-body shaking at top of shrug starting on first rep, immediately resolves on lowering shoulders; no discomfort"
+2026-12-03,20261203-01,suitcase_carry,1,left,40,,45,,moderate,,Overall exercise effort
+2026-12-03,20261203-01,suitcase_carry,1,right,40,,45,,moderate,,Overall exercise effort
+2026-12-03,20261203-01,suitcase_carry,2,left,40,,45,,moderate,,Left grip tough on second set
+2026-12-03,20261203-01,suitcase_carry,2,right,40,,45,,moderate,,Overall exercise effort
