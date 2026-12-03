@@ -1,40 +1,54 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27 based on the recorded workout history and the user's request for six weighted exercises in each routine. The exact earlier A/B plans were not recovered; this is a revised program.
+Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-01. This is the current working reference, not a record of completed workouts.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. The last recorded session (2026-11-25) corresponds most closely to A; the next planned session (2026-11-27) is B. A planned session is not a completed workout; only record actual user-reported results in sets.csv.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-01) was B.
 
 ## Workout A — Flat bench
 
-| Weighted exercise | Starting weight (lb) | Working sets |
+| Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
 | Flat dumbbell bench press | 40 | 2 x 12 |
-| Chest-supported dumbbell row | 40 | 3 x 12 |
+| Chest-supported dumbbell row | 45 | 2–3 x 12 |
 | Seated dumbbell shoulder press, back supported | 25 | 2 x 12 |
 | Seated hammer curl | 22.5 | 2 x 10–12 |
 | Seated dumbbell lateral raise | 10 | 2 x 12 |
 | Suitcase carry | 40 | 2 x 45 sec each side |
 
+Optional/recent addition: dumbbell shrugs, 30 lb per dumbbell, 2 x 12 (first logged November 29). Keep separate from the six established weighted exercises until confirmed as a permanent addition.
+
 ## Workout B — Incline bench
 
-| Weighted exercise | Starting weight (lb) | Working sets |
+| Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
-| Incline dumbbell bench press | 35 | 2 x 10–12 |
-| Dumbbell pullover | 15 (one dumbbell total) | 2 x 10–12 |
-| Chest-supported dumbbell reverse fly | 5 | 2 x 12 |
+| Incline dumbbell bench press (25-degree incline) | 35 | 3 x 10–12 |
+| Chest-supported dumbbell row | 45 | 3 x 12 |
+| Chest-supported dumbbell reverse fly | 7.5 | 2 x 12 |
 | Standing supinated dumbbell curl | 22.5 | 2 x 10–12 |
-| Lying dumbbell triceps extension | 10 | 2 x 12 |
+| Lying dumbbell triceps extension | 15 | 2 x 12 |
 | Farmer carry | 45 | 2 x 45 sec |
 
-Both routines additionally include 4–5 x 12 bodyweight squats and 2 x 12 dead bugs (12 total alternating repetitions per set). Squats can be done first and dead bugs early or at the end as preferred. Warm up with light sets as needed. All weights are per dumbbell unless explicitly indicated otherwise.
+Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and three row sets reflect the latest B session. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
+
+## Both routines and recovery-day core
+
+- Bodyweight squats: 4–5 x 12 (five sets in each of the latest A and B sessions).
+- Dead bugs: 2 x 12 total alternating repetitions.
+- Bird dogs: 2 x 12 as logged on November 29 and December 1; exact per-side counting convention is not confirmed.
+- Core work may be completed separately from the strength workout. Recovery-day core is also an option.
+- Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
 ## Progression and substitutions
 
 - Read this plan and the latest actual entries in sets.csv at the beginning of each workout. Adapt targets based on actual clean reps and effort. Do not assume the weights above remain current forever.
 - Rest around 90–120 seconds between compound sets, longer if needed; 60–90 seconds for isolation sets.
 - Prioritize controlled full-range repetitions and about 1–3 reps in reserve. Stop when technique deteriorates or discomfort occurs. Increase resistance only when all sets reach their target comfortably with good form; use the smallest available increment.
-- Pullovers, reverse flyes and lying triceps extensions are new; the weights are trial targets, not established working weights. Use a lighter weight if needed. Pullovers are not a full substitute for rows; if uncomfortable or poorly tolerated, substitute chest-supported rows. For pullovers, avoid excessive lower-back arching and use a comfortable shoulder range.
-- Farmer carry progression from 40 to 45 lb per hand is optional if the back and grip feel good; otherwise use the established 40 lb.
-- Keep squats unweighted for now because of prior possible back discomfort with goblet squats. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
-- The exercise catalog does not yet contain the three new movements; add appropriate catalog entries when first logging confirmed sets. Do not count a planned exercise as completed.
-- Log only actual completed sets, reps, weight and user-reported effort/notes. Follow the existing CSV conventions in README.md.
+- For Workout A rows, the latest A session used two sets at 45 lb; the third set is conditional on tolerance and form. Do not automatically increase shoulder press weight: 25 lb is the last logged working load.
+- Reverse flyes and triceps extensions are relatively new movements. Keep triceps extensions at two sets while assessing recovery; use a lighter weight if needed.
+- Keep squats unweighted for now. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
+- Update PROGRAM.md when a routine change is agreed or a working baseline changes. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
+
+## Revision history
+
+- 2026-11-27: Established revised six-weighted-exercise A/B program.
+- 2026-12-03: Refreshed working weights and set targets from November 29 and December 1 sessions; recorded row substitution, recent shrugs and bird dogs; removed stale next-workout date. Unconfirmed permanent additions remain provisional.
