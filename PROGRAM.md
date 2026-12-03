@@ -1,23 +1,23 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-01. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-03. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last full workout reflected in the baseline: 2026-12-01 (B). Last workflow review: 2026-12-03.
+Last full workout reflected in the baseline: 2026-12-03 (A). Last workflow review: 2026-12-03.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-01) was B.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-03) was A; next full workout is B.
 
 ## Workout A — Flat bench
 
 | Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
-| Flat dumbbell bench press | 40 | 2 x 12 |
-| Chest-supported dumbbell row | 45 | 2–3 x 12 |
-| Seated dumbbell shoulder press, back supported | 25 | 2 x 12 |
+| Flat dumbbell bench press | 40 | 3 x 10–12 |
+| Chest-supported dumbbell row | 45 | 3 x 12 |
+| Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
 | Seated hammer curl | 22.5 | 2 x 10–12 |
-| Seated dumbbell lateral raise | 10 | 2 x 12 |
+| Seated dumbbell lateral raise | 10 | 3 x 12 |
 | Suitcase carry | 40 | 2 x 45 sec each side |
 
-Optional/recent addition: dumbbell shrugs, 30 lb per dumbbell, 2 x 12 (first logged November 29). Keep separate from the six established weighted exercises until confirmed as a permanent addition.
+Optional/recent addition: dumbbell shrugs (first logged November 29). Completed 35 lb x 12/12 on December 3 at moderate effort, but reported head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. Do not increase weight; next time omit or try unloaded movement and then a lighter load (e.g., 20 lb) only if symptom-free; discontinue if shaking recurs. Seek medical assessment if recurring or occurring outside exercise. Keep separate from the six established weighted exercises until confirmed as a permanent addition.
 
 ## Workout B — Incline bench
 
@@ -59,7 +59,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Read this plan and the latest actual entries in sets.csv at the beginning of each workout. Adapt targets based on actual clean reps and effort. Do not assume the weights above remain current forever.
 - Rest around 90–120 seconds between compound sets, longer if needed; 60–90 seconds for isolation sets.
 - Prioritize controlled full-range repetitions and about 1–3 reps in reserve. Stop when technique deteriorates or discomfort occurs. Increase resistance only when all sets reach their target comfortably with good form; use the smallest available increment.
-- For Workout A rows, the latest A session used two sets at 45 lb; the third set is conditional on tolerance and form. Do not automatically increase shoulder press weight: 25 lb is the last logged working load.
+- Workout A rows: repeat 45 lb for 3 x 12 before increasing; prioritize form and back tolerance. Flat press: first 3 x 12 at 40 lb on December 3, moderate-hard; consolidate before adding weight. Shoulder press: 30 lb x 12/9 on December 3, moderate-hard; repeat 30 lb for two controlled sets, with 25 lb available as a back-off if needed. Hammer curls: hold 22.5 lb because 2 x 12 was tough. Lateral raises: repeat three sets at 10 lb before increasing. Suitcase carries: maintain 40 lb for 2 x 45 sec each side; left grip was tough in the second set.
 - Reverse flyes and triceps extensions are relatively new movements. Keep triceps extensions at two sets while assessing recovery; use a lighter weight if needed.
 - Keep squats unweighted for now. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
 - Update PROGRAM.md after every completed strength/core workout, not just when a routine change is explicitly requested. Carry forward the next-session targets based on the results and decisions made during the workout. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
@@ -70,3 +70,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-03: Refreshed working weights and set targets from November 29 and December 1 sessions; recorded row substitution, recent shrugs and bird dogs; removed stale next-workout date. Unconfirmed permanent additions remain provisional.
 - 2026-12-03: Established mandatory post-workout review and update workflow; prescription targets unchanged.
 - 2026-12-03: Recorded exact adjustable dumbbell weight settings and progression constraints; existing working targets unchanged.
+- 2026-12-03: Logged Workout A and previously reported December 2 core session. Updated A targets for bench, rows, shoulder press and lateral raises; retained other established loads and made shrugs conditional due to reported shaking. B targets unchanged. No December 3 core work or back-status report assumed.
