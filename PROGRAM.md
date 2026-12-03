@@ -1,6 +1,8 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-01. This is the current working reference, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-01. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+
+Last full workout reflected in the baseline: 2026-12-01 (B). Last workflow review: 2026-12-03.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-01) was B.
 
@@ -38,6 +40,14 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
+## Required workout-day workflow
+
+1. Before each workout, read this file and the latest relevant entries in sets.csv. Determine whether A or B is next and use the current prescription as the starting point; do not reconstruct the routine from memory alone.
+2. During the workout, adjust exercise selection, weights, sets, reps and carry durations as appropriate based on the user's actual performance, feedback and decisions.
+3. After every workout, including standalone core sessions, log actual reported results in sets.csv (or cardio.csv for cardio-only sessions) and review this file. For strength/core sessions, commit an updated PROGRAM.md even if no prescription changes are warranted; for cardio-only sessions, review whether the training prescription needs a change. Update the last-workout/review dates accurately, and record any changed next-session targets, additions, removals, substitutions or progression decisions. Never label an unreported workout as completed.
+4. Maintain A and B independently, while updating shared exercises across both where the change is applicable. Preserve established targets when a one-off lighter or exploratory set does not justify a permanent change. Clearly label experiments and conditional targets; do not automatically advance every weight after a successful session.
+5. Do not close out a completed workout without reviewing and updating the baseline. If the user supplies additional results later, reconcile the log and prescription. If a GitHub write fails, report it rather than implying the updates were saved.
+
 ## Progression and substitutions
 
 - Read this plan and the latest actual entries in sets.csv at the beginning of each workout. Adapt targets based on actual clean reps and effort. Do not assume the weights above remain current forever.
@@ -46,9 +56,10 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - For Workout A rows, the latest A session used two sets at 45 lb; the third set is conditional on tolerance and form. Do not automatically increase shoulder press weight: 25 lb is the last logged working load.
 - Reverse flyes and triceps extensions are relatively new movements. Keep triceps extensions at two sets while assessing recovery; use a lighter weight if needed.
 - Keep squats unweighted for now. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
-- Update PROGRAM.md when a routine change is agreed or a working baseline changes. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
+- Update PROGRAM.md after every completed strength/core workout, not just when a routine change is explicitly requested. Carry forward the next-session targets based on the results and decisions made during the workout. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
 
 ## Revision history
 
 - 2026-11-27: Established revised six-weighted-exercise A/B program.
 - 2026-12-03: Refreshed working weights and set targets from November 29 and December 1 sessions; recorded row substitution, recent shrugs and bird dogs; removed stale next-workout date. Unconfirmed permanent additions remain provisional.
+- 2026-12-03: Established mandatory post-workout review and update workflow; prescription targets unchanged.
