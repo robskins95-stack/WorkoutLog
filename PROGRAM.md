@@ -40,6 +40,12 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
+## Equipment constraints — adjustable dumbbells
+
+- Available weights per dumbbell (lb): 5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5, 25, 30, 35, 40, 45, 50, 52.5.
+- Increments are 2.5 lb from 5 through 25 lb, then 5 lb through 50 lb, with a final 52.5 lb setting. Never prescribe unavailable weights (e.g., 27.5 lb).
+- Larger increments (especially 25 to 30 lb, a 20% increase) may warrant additional clean reps, an additional set when appropriate, or a lower-rep heavier trial followed by a lighter back-off set. Progress according to form, effort, recovery and back tolerance rather than forcing a weight increase.
+
 ## Required workout-day workflow
 
 1. Before each workout, read this file and the latest relevant entries in sets.csv. Determine whether A or B is next and use the current prescription as the starting point; do not reconstruct the routine from memory alone.
@@ -63,3 +69,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-11-27: Established revised six-weighted-exercise A/B program.
 - 2026-12-03: Refreshed working weights and set targets from November 29 and December 1 sessions; recorded row substitution, recent shrugs and bird dogs; removed stale next-workout date. Unconfirmed permanent additions remain provisional.
 - 2026-12-03: Established mandatory post-workout review and update workflow; prescription targets unchanged.
+- 2026-12-03: Recorded exact adjustable dumbbell weight settings and progression constraints; existing working targets unchanged.
