@@ -1,10 +1,10 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-03 from the existing program and completed sessions through 2026-12-03. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-06 from the existing program and completed sessions through 2026-12-06. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last full workout reflected in the baseline: 2026-12-03 (A). Last workflow review: 2026-12-03.
+Last full workout reflected in the baseline: 2026-12-06 (B). Last workflow review: 2026-12-06.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-03) was A; next full workout is B.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-06) was B; next full workout is A.
 
 ## Workout A — Flat bench
 
@@ -34,7 +34,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 ## Both routines and recovery-day core
 
-- Bodyweight squats: 4–5 x 12 (five sets in each of the latest A and B sessions).
+- Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: 2 x 12 total alternating repetitions.
 - Bird dogs: 2 x 12 as logged on November 29 and December 1; exact per-side counting convention is not confirmed.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
@@ -59,8 +59,9 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Read this plan and the latest actual entries in sets.csv at the beginning of each workout. Adapt targets based on actual clean reps and effort. Do not assume the weights above remain current forever.
 - Rest around 90–120 seconds between compound sets, longer if needed; 60–90 seconds for isolation sets.
 - Prioritize controlled full-range repetitions and about 1–3 reps in reserve. Stop when technique deteriorates or discomfort occurs. Increase resistance only when all sets reach their target comfortably with good form; use the smallest available increment.
-- Workout A rows: repeat 45 lb for 3 x 12 before increasing; prioritize form and back tolerance. Flat press: first 3 x 12 at 40 lb on December 3, moderate-hard; consolidate before adding weight. Shoulder press: 30 lb x 12/9 on December 3, moderate-hard; repeat 30 lb for two controlled sets, with 25 lb available as a back-off if needed. Hammer curls: hold 22.5 lb because 2 x 12 was tough. Lateral raises: repeat three sets at 10 lb before increasing. Suitcase carries: maintain 40 lb for 2 x 45 sec each side; left grip was tough in the second set.
-- Reverse flyes and triceps extensions are relatively new movements. Keep triceps extensions at two sets while assessing recovery; use a lighter weight if needed.
+- Shared rows (A/B): 45 lb x 12/12/12 at moderate effort on December 1, 3 and 6. Next A: conditional trial of 50 lb for one set of 8–10 controlled reps if back feels good and warm-up/form are comfortable, then 45 lb for two sets of 12; otherwise repeat 45 lb for 3 x 12. Keep 45 lb as established baseline until trial is evaluated; prioritize form and back tolerance. Workout A: Flat press: first 3 x 12 at 40 lb on December 3, moderate-hard; consolidate before adding weight. Shoulder press: 30 lb x 12/9 on December 3, moderate-hard; repeat 30 lb for two controlled sets, with 25 lb available as a back-off if needed. Hammer curls: hold 22.5 lb because 2 x 12 was tough. Lateral raises: repeat three sets at 10 lb before increasing. Suitcase carries: maintain 40 lb for 2 x 45 sec each side; left grip was tough in the second set.
+- Workout B progression after December 6: incline press remains 35 lb for 3 x 10–12 (12/12/11, moderate-hard with deliberately slower lowering). Reverse flyes were fairly easy at 7.5 lb x 12/12 with improved shoulder-blade engagement; next B try 10 lb for one set of 8–10 controlled full-range reps, then use 7.5 lb for 12 on the second set if the heavier load compromises form or is too demanding. The jump is 33%; this is an experiment, not a permanent increase. Standing curls remain 22.5 lb for two sets (12/12, tough). Keep triceps extensions at 15 lb for two sets of 12; first set easy, second tough at end, overall easy-moderate. Farmer carries remain 45 lb for 2 x 45 sec; left grip improved on December 6.
+- Rest/tempo experiment (December 6): three-minute intervals between weighted sets, with bodyweight squats interspersed within those intervals; intentionally slower lowering. Continue controlled lowering (roughly 2–3 seconds as a suggested target, not a measured past tempo) and consider repeating three-minute intervals; allow extra passive rest if still fatigued or breathing heavily. Keep the established squat volume rather than performing squats after every weighted set. No permanent change to the rest prescription until further assessment.
 - Keep squats unweighted for now. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
 - Update PROGRAM.md after every completed strength/core workout, not just when a routine change is explicitly requested. Carry forward the next-session targets based on the results and decisions made during the workout. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
 
@@ -72,3 +73,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-03: Recorded exact adjustable dumbbell weight settings and progression constraints; existing working targets unchanged.
 - 2026-12-03: Logged Workout A and previously reported December 2 core session. Updated A targets for bench, rows, shoulder press and lateral raises; retained other established loads and made shrugs conditional due to reported shaking. B targets unchanged. No December 3 core work or back-status report assumed.
 - 2026-12-03: Post-workout follow-up confirmed back felt great and no issues anywhere; retain current targets and prior conditional shrug guidance. No additional core work reported.
+- 2026-12-06: Logged Workout B (20 reported sets including six squat sets). Reviewed all targets; retained baseline weights and added conditional next-session trials for rows (50 lb, next A) and reverse flyes (10 lb, next B). Recorded rest/tempo and interspersed-squat experiments without making them permanent. Core work and current back status not yet reported; neither assumed.
