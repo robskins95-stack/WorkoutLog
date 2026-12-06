@@ -304,3 +304,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-06,20261206-01,lying_dumbbell_triceps_extension,2,both,15,12,,,moderate-hard,,Overall easy to moderate; second set got tough at end
 2026-12-06,20261206-01,farmer_carry,1,both,45,,45,,easy-moderate,,
 2026-12-06,20261206-01,farmer_carry,2,both,45,,45,,easy-moderate,,Overall effort easy to moderate; left grip not bad; post-workout back feels good and overall feels good
+2026-12-06,20261206-01,dead_bug,1,both,,12,,,,,Reported later; usual total alternating repetition convention
+2026-12-06,20261206-01,dead_bug,2,both,,12,,,,,
+2026-12-06,20261206-01,bird_dog,1,both,,12,,,,,Reported later; per-side counting convention not specified
+2026-12-06,20261206-01,bird_dog,2,both,,12,,,,,
