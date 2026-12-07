@@ -1,8 +1,8 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-06 from the existing program and completed sessions through 2026-12-06. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-07 from the existing program and completed sessions through 2026-12-07. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last full workout reflected in the baseline: 2026-12-06 (B). Last workflow review: 2026-12-06.
+Last full workout reflected in the baseline: 2026-12-06 (B). Last standalone core session and workflow review: 2026-12-07.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-06) was B; next full workout is A.
 
@@ -36,7 +36,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: baseline 2 x 12 total alternating repetitions; next core session trial 3 x 12 if form and back comfort remain good. Retain two sets if control deteriorates or recovery is inadequate.
-- Bird dogs: 2 x 12 as logged on November 29 and December 1; exact per-side counting convention is not confirmed.
+- Bird dogs: 2 x 12 with a controlled five-count hold per rep as completed December 7; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
@@ -76,3 +76,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-06: Logged Workout B (20 reported sets including six squat sets). Reviewed all targets; retained baseline weights and added conditional next-session trials for rows (50 lb, next A) and reverse flyes (10 lb, next B). Recorded rest/tempo and interspersed-squat experiments without making them permanent. Core work subsequently reported completed (dead bugs 2 x 12 and bird dogs 2 x 12; 24 total session sets); post-workout follow-up confirms back feels good and overall feels good. Conditional trials remain subject to next-session tolerance.
 - 2026-12-06: Reconciled later-reported core work. All nine planned exercises completed; 24 total sets. Core targets and next Workout A prescription unchanged.
 - 2026-12-06: User reports dead bugs are getting easier and is considering a third set. Add conditional 3 x 12 trial to next core session (12 total alternating reps per set); bird dogs remain 2 x 12. No third set recorded as completed today.
+- 2026-12-07: Standalone core session logged: dead bugs 2 x 12 and bird dogs 2 x 12 with five-count holds each rep. Retain two sets as baseline for both; optional third dead bug set remains conditional. Repeat five-count bird dog holds if controlled and comfortable. No full strength session reported; next full workout remains A.
