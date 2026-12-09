@@ -324,7 +324,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-08,20261208-01,dumbbell_lateral_raise,2,both,10,12,,,easy-moderate,,
 2026-12-08,20261208-01,dumbbell_lateral_raise,3,both,10,12,,,easy-moderate,,Overall easy to moderate
 2026-12-08,20261208-01,dumbbell_shrug,1,both,20,12,,,easy,,
-2026-12-08,20261208-01,dumbbell_shrug,2,both,20,12,,,easy,,Overall easy-ish
+2026-12-08,20261208-01,dumbbell_shrug,2,both,20,12,,,easy,,Overall easy-ish; follow-up: no shaking unless tensing very hard at the top
 2026-12-08,20261208-01,suitcase_carry,1,left,40,,45,,easy,,
 2026-12-08,20261208-01,suitcase_carry,1,right,40,,45,,easy,,
 2026-12-08,20261208-01,suitcase_carry,2,left,40,,45,,easy,,
