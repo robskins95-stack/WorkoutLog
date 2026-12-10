@@ -334,3 +334,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-08,20261208-01,bodyweight_squat,3,both,,12,,,,,
 2026-12-08,20261208-01,bodyweight_squat,4,both,,12,,,,,
 2026-12-08,20261208-01,bodyweight_squat,5,both,,12,,,,,
+2026-12-09,20261209-01,dead_bug,1,both,,12,,,,,
+2026-12-09,20261209-01,dead_bug,2,both,,12,,,,,
+2026-12-09,20261209-01,bird_dog,1,both,,12,,,,,Five-count hold each rep; per-side counting convention not specified
+2026-12-09,20261209-01,bird_dog,2,both,,12,,,,,Five-count hold each rep
