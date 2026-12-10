@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-09 from the existing program and completed sessions through 2026-12-08. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last full workout reflected in the baseline: 2026-12-08 (A). Last standalone core session: 2026-12-07. Last program review: 2026-12-09.
+Last full workout reflected in the baseline: 2026-12-08 (A). Last standalone core session: 2026-12-09. Last program review: 2026-12-09.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged full workout (2026-12-08) was A; next full workout is B.
 
@@ -36,8 +36,8 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 ## Both routines and recovery-day core
 
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
-- Dead bugs: baseline 2 x 12 total alternating repetitions; next core session trial 3 x 12 if form and back comfort remain good. Retain two sets if control deteriorates or recovery is inadequate.
-- Bird dogs: 2 x 12 with a controlled five-count hold per rep as completed December 7; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
+- Dead bugs: baseline 2 x 12 total alternating repetitions; optional next core session trial 3 x 12 if form and back comfort remain good. Retain two sets if control deteriorates or recovery is inadequate.
+- Bird dogs: 2 x 12 with a controlled five-count hold per rep as completed December 7 and 9; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
@@ -84,3 +84,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-09: Follow-up reported mild elbow pain only during December 8 curls; recorded in sets.csv. Temporarily reduce or omit direct curls in both routines according to symptoms; no change to other targets unless they provoke pain. Side/location and post-workout symptoms not yet reported.
 - 2026-12-09: User clarified December 8 curl-related discomfort was at the inside/front of both elbows. Post-workout symptoms remain unknown. Retain temporary curl precautions and monitor other movements for symptoms.
 - 2026-12-09: Further clarification of December 8 curls: discomfort only at bottom/setup position; actual curling motion painless. Keep temporary lighter-load precautions and avoid forceful elbow extension during setup. Post-workout status still unknown.
+- 2026-12-09: Logged standalone core session: dead bugs 2 x 12 and bird dogs 2 x 12 with five-count holds. Retain baseline of two sets each and optional third dead bug set only if controlled and comfortable. No effort, symptoms, or form assessment reported; no full strength session reported. Next full workout remains B.
