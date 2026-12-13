@@ -1,8 +1,8 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-12 from the existing program and completed sessions through 2026-12-12. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-13 from the existing program and completed sessions through 2026-12-13. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-12 (A). Last core work: 2026-12-12 (later same day as Workout A). Last standalone core session: 2026-12-09. Last program review: 2026-12-12.
+Last strength workout reflected in the baseline: 2026-12-12 (A). Last core work: 2026-12-13 (standalone). Last standalone core session: 2026-12-13. Last program review: 2026-12-13.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-12) was A (24 exercise sets including later-reported core work, counting each carry round once); next full workout is B.
 
@@ -36,7 +36,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 ## Both routines and recovery-day core
 
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
-- Dead bugs: next core session aim for 3 x 12–16 total alternating repetitions if form, recovery and back comfort remain good; 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported.
+- Dead bugs: next core session aim for 3 x 12–16 total alternating repetitions if form, recovery and back comfort remain good; 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported. December 13 repeated 12/16/20 (48 total); retain the current target range and do not increase volume yet. Today's effort, form and back response not reported.
 - Bird dogs: 2 x 12 with a controlled five-count hold per rep as completed December 7, 9 and 10; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
@@ -93,3 +93,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-12: Technique follow-up: user reports lowering under control across exercises and sometimes using a faster tempo on raises; exact phase and timing not specified. Continue smooth lifting and controlled lowering (roughly 2–3 seconds as an optional cue, not a measured tempo); avoid momentum or dropping the weights. No change to weights, sets or next workout targets.
 - 2026-12-12: Reconciled later same-day core work with Workout A: dead bugs 12/16/20 and bird dogs 12/12 (five additional sets; 24 total exercise sets, 26 CSV rows counting carry sides separately). Dead bugs doubled usual total reps from 24 to 48; next target 3 x 12–16 as tolerated with 2 x 12 fallback. Bird dog target remains 2 x 12 with controlled five-count holds, but actual hold duration today was not reported. Core effort, form and back response not reported; do not infer. No changes to strength targets; next workout B.
 - 2026-12-12: Follow-up reported the final 20-rep dead bug set felt good. Retain existing core targets; no specific form assessment or bird dog hold duration reported.
+- 2026-12-13: Logged standalone dead bugs 12/16/20 (48 total alternating reps by usual convention); repeated prior session volume. Retain current core targets without further progression until form and recovery are confirmed. No bird dogs or full strength session reported today; next full workout remains B. No other prescription changes.
