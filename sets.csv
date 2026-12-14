@@ -404,3 +404,5 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-14,20261214-01,lying_dumbbell_triceps_extension,2,both,15,15,,,easy,,Overall effort easy
 2026-12-14,20261214-01,farmer_carry,1,both,45,,60,,,,
 2026-12-14,20261214-01,farmer_carry,2,both,45,,60,,,,Overall effort easy-ish except left grip
+2026-12-14,20261214-01,dead_bug,1,both,,12,,,,,Evening core; usual total alternating repetitions
+2026-12-14,20261214-01,dead_bug,2,both,,12,,,,,Evening core; usual total alternating repetitions
