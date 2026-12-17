@@ -1,10 +1,10 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-14 from the existing program and completed sessions through 2026-12-14. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-16 from the existing program and completed sessions through 2026-12-16. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-14 (B). Last core work: 2026-12-14 (later same day as Workout B). Last standalone core session: 2026-12-13. Last program review: 2026-12-14.
+Last strength workout reflected in the baseline: 2026-12-16 (A). Last core work: 2026-12-16. Last standalone core session: 2026-12-13. Last program review: 2026-12-16.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-14) was B (22 reported exercise sets including bonus shrug and later same-day core); next full workout is A.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-16) was A (25 exercise sets; 27 CSV rows including separate carry sides); next full workout is B.
 
 ## Workout A — Flat bench
 
@@ -13,8 +13,8 @@ Alternate A and B on strength-training days, usually leaving at least one recove
 | Flat dumbbell bench press | 40 | Aim for 3 x 10–12 (12 each if controlled); stop at two if recovery or form warrants |
 | Chest-supported dumbbell row | 50 | 3 x 10–12 if recovered and controlled; 45 lb back-off or omit third set if needed |
 | Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
-| Seated hammer curl | 22.5 baseline; temporarily 15–17.5 if pain-free | 1–2 x 10–12; omit if painful |
-| Seated dumbbell lateral raise | 10 baseline; next A trial 12.5 | 12.5 x 10–12 for first set if controlled; then 10–12.5 for 1–2 sets of 10–15 as tolerated |
+| Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–12; omit if painful |
+| Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
 | Dumbbell shrug | 20 | 2 x 12–15, only if symptom-free |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
@@ -27,8 +27,8 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 | Incline dumbbell bench press (25-degree incline) | 35 | 3 x 10–12 if recovered and controlled; stop at two if needed |
 | Chest-supported dumbbell row | 50 | 3 x 10–12 if recovered and controlled; 45 lb back-off or omit third set if needed |
 | Chest-supported dumbbell reverse fly | 10 | 2 x 12–15; aim for 15/15 with controlled form |
-| Standing supinated dumbbell curl | 22.5 baseline; temporarily 15–17.5 if pain-free | 1–2 x 10–12; omit if painful |
-| Lying dumbbell triceps extension | 15; conditional 17.5 trial | 15 x 15/15 or trial 17.5 x 10–12 then 15 x 12–15 only if elbows symptom-free and form controlled |
+| Standing supinated dumbbell curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–12; omit if painful |
+| Lying dumbbell triceps extension | 15; defer 17.5 trial pending elbow recovery | 15 x 12–15 for 2 sets only if elbows comfortable; omit if painful |
 | Farmer carry | 45 | 2 x 45–60 sec; aim for 60 if grip and posture remain controlled |
 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three quality incline press sets and shared row sets at current loads reflect the successful December 14 B session. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
@@ -68,6 +68,8 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Keep squats unweighted for now. Avoid adding loaded hinges or squats until tolerated and discussed. Do not push through back pain.
 - Update PROGRAM.md after every completed strength/core workout, not just when a routine change is explicitly requested. Carry forward the next-session targets based on the results and decisions made during the workout. Keep proposed experiments clearly labeled. Use sets.csv only for actual completed sets, reps, weights and user-reported effort/notes, following README.md. Add catalog entries to exercises.csv as necessary. A planned session is not a completed workout.
 
+- December 16 progression (current targets supersede older guidance): flat bench 40 lb x 12/12/12 tough; retain 3 x 10–12 at 40, two sets if needed. Rows 50 lb x 12/12 moderate; retain 2–3 x 10–12 in both routines, third optional. Shoulder press 30 lb x 12/12 moderate-hard; hold. Hammer curls 15 lb x 12/12 easy, no pain during curls but left elbow a bit tender afterward; hold 15 lb maximum for direct curls, only if comfortable at rest and during setup/movement; omit if painful. Defer heavier curls and triceps trial until tenderness resolves; next B triceps 15 lb x 2 x 12–15 only if comfortable. Lateral raises 12.5 lb x 12/12 tough; adopt 12.5 as working target for 2 x 10–12, 10 fallback. Shrugs 20 lb x 15/15 easy, no shaking; retain 20 lb for now. Suitcase carry 45 lb x 2 x 45 sec easy; retain load and duration, monitor grip and posture. Squats 5 x 12; dead bugs 12/16/20 and bird dogs 12/12; retain targets, actual bird dog hold not reported. No back pain reported. Next B; incline press 35 lb x 3 x 10–12, reverse fly 10 lb x 2 x 12–15, farmer carry 45 lb x 2 x 45–60 sec. No further load increases planned while elbow tender. Seek assessment if tenderness persists or worsens.
+
 ## Revision history
 
 - 2026-11-27: Established revised six-weighted-exercise A/B program.
@@ -100,3 +102,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-14: Follow-up: user reports some conscious focus on leg drive during incline pressing. Use steady foot pressure for stability, keep glutes on bench and avoid excessive lumbar arch or hip thrust. No measured effect on performance or form confirmation; no target changes.
 - 2026-12-14: User clarified leg drive is performed without lifting glutes off bench or exaggerating back arch. No change to prescribed weights or sets.
 - 2026-12-14: Reconciled evening core work with Workout B: dead bugs 2 x 12 (24 total alternating reps by usual convention). Updated session total to 22 sets (257 reps plus 120 seconds farmer carries). No bird dogs, effort or symptom status reported. Retain core prescription, with 2 x 12 as an acceptable lower-volume option and 12/16/20 conditional on recovery and form. Next full workout remains A.
+- 2026-12-16: Logged Workout A (25 exercise sets, 27 CSV rows); confirmed carry weight 45 lb, no curl pain during exercise but left elbow tenderness afterward, no shrug shaking and no back pain. Updated next targets as above; next B.
