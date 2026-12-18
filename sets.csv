@@ -433,3 +433,25 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-16,20261216-01,dead_bug,3,both,,20,,,,,
 2026-12-16,20261216-01,bird_dog,1,both,,12,,,,,
 2026-12-16,20261216-01,bird_dog,2,both,,12,,,,,Hold duration not reported
+2026-12-18,20261218-01,bodyweight_squat,1,both,,12,,,,,
+2026-12-18,20261218-01,bodyweight_squat,2,both,,12,,,,,
+2026-12-18,20261218-01,bodyweight_squat,3,both,,12,,,,,
+2026-12-18,20261218-01,bodyweight_squat,4,both,,12,,,,,
+2026-12-18,20261218-01,bodyweight_squat,5,both,,12,,,,,
+2026-12-18,20261218-01,incline_dumbbell_bench_press,1,both,35,12,,,moderate-hard,,
+2026-12-18,20261218-01,incline_dumbbell_bench_press,2,both,35,12,,,moderate-hard,,
+2026-12-18,20261218-01,incline_dumbbell_bench_press,3,both,35,12,,,moderate-hard,,Overall effort moderate to tough
+2026-12-18,20261218-01,chest_supported_dumbbell_row,1,both,50,12,,,,,
+2026-12-18,20261218-01,chest_supported_dumbbell_row,2,both,50,12,,,,,
+2026-12-18,20261218-01,chest_supported_dumbbell_row,3,both,50,12,,,,,
+2026-12-18,20261218-01,chest_supported_dumbbell_reverse_fly,1,both,10,15,,,easy-moderate,,
+2026-12-18,20261218-01,chest_supported_dumbbell_reverse_fly,2,both,10,15,,,easy-moderate,,
+2026-12-18,20261218-01,dumbbell_curl,1,both,15,12,,,easy,,
+2026-12-18,20261218-01,dumbbell_curl,2,both,15,12,,,easy,,Standing; left elbow felt good before workout; during and after symptom status not reported
+2026-12-18,20261218-01,lying_dumbbell_triceps_extension,1,both,15,15,,,easy,,
+2026-12-18,20261218-01,lying_dumbbell_triceps_extension,2,both,15,15,,,easy,,
+2026-12-18,20261218-01,dumbbell_hip_thrust,1,both,,12,,,,,First trial; bodyweight practice set
+2026-12-18,20261218-01,dumbbell_hip_thrust,2,both,20,12,,,,,
+2026-12-18,20261218-01,dumbbell_hip_thrust,3,both,20,12,,,easy,,Overall effort easy; trial; 20 lb total external resistance per single-dumbbell prescription; back response not yet reported
+2026-12-18,20261218-01,farmer_carry,1,both,45,,45,,moderate,,
+2026-12-18,20261218-01,farmer_carry,2,both,45,,45,,moderate,,
