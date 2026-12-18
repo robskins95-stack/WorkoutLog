@@ -20,3 +20,4 @@ chest_supported_dumbbell_reverse_fly,Chest-supported dumbbell reverse fly,Dumbbe
 lying_dumbbell_triceps_extension,Lying dumbbell triceps extension,Dumbbells and bench,per_dumbbell,reps,Triceps,Forearm stabilizers
 bird_dog,Bird dog,Bodyweight,bodyweight,reps,Core; Spinal erectors,Glutes; Shoulder stabilizers
 dumbbell_shrug,Dumbbell shrug,Dumbbells,per_dumbbell,reps,Upper trapezius,Levator scapulae; Grip
+dumbbell_hip_thrust,Hip thrust,Bodyweight or dumbbell and bench,total_external_load,reps,Glutes,Hamstrings; Core
