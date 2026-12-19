@@ -460,3 +460,10 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-18,20261218-01,dead_bug,3,both,,20,,,,,
 2026-12-18,20261218-01,bird_dog,1,both,,12,,,,,Later same day
 2026-12-18,20261218-01,bird_dog,2,both,,12,,,,,Hold duration not reported
+2026-12-19,20261219-01,dead_bug,1,both,,12,,,,,Usual total alternating repetitions
+2026-12-19,20261219-01,dead_bug,2,both,,16,,,,,
+2026-12-19,20261219-01,dead_bug,3,both,,20,,,,,
+2026-12-19,20261219-01,bird_dog,1,both,,12,,,,,
+2026-12-19,20261219-01,bird_dog,2,both,,12,,,,,Hold duration not reported
+2026-12-19,20261219-01,glute_bridge,1,both,,12,,,,,First unweighted floor-bridge trial
+2026-12-19,20261219-01,glute_bridge,2,both,,12,,,,,Effort and back response not reported
