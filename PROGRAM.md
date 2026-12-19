@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-18 from the existing program and completed sessions through 2026-12-18. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-18 (B). Last core work: 2026-12-18. Last standalone core session: 2026-12-13. Last program review: 2026-12-19.
+Last strength workout reflected in the baseline: 2026-12-18 (B). Last core work: 2026-12-19. Last standalone core session: 2026-12-19. Last program review: 2026-12-19.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-18) was B (27 exercise sets, 324 reported repetitions and 90 seconds of farmer carries including later core work); next full workout is A.
 
@@ -39,6 +39,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: next core session aim for 12/16/20 total alternating repetitions if form, recovery and back comfort remain good; 3 x 12–16 or 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported. December 13 repeated 12/16/20 (48 total); retain the current target range and do not increase volume yet. Follow-up: felt good; final few reps tough but good form; slightly winded with recovery in about 10 seconds. No specific back symptom assessment reported.
 - Bird dogs: 2 x 12 with a controlled five-count hold per rep as completed December 7, 9 and 10; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
+- Glute bridges (optional recovery-day trial): bodyweight only, 2 x 12 with shoulders on the floor; repeat only if form and recovery are comfortable. Avoid lumbar hyperextension, hold briefly and lower under control; keep well short of muscular failure. First trial completed December 19; effort and symptom response pending. Do not increase volume or add load yet; weighted hip thrusts remain Workout B only.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
@@ -116,3 +117,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-18: Follow-up confirmed back felt fine during hip thrusts; delayed response pending. Right elbow pain has resolved; mild positional left elbow discomfort persists with palm forward and near full extension, including press setup but not pressing itself. Updated temporary elbow precautions; no new sets or core work reported.
 - 2026-12-18: Reconciled later same-day core work with Workout B: dead bugs 12/16/20 (48 total alternating reps) and bird dogs 12/12 (24 reported reps; counting convention and hold duration not confirmed). Updated session total to 27 exercise sets and 324 reported reps plus 90 seconds farmer carries. Retain core and strength prescriptions; next full workout A. No new symptom or form assessment inferred.
 - 2026-12-19: Next-day follow-up for December 18: no back pain reported; user endorses hip thrusts. Promote hip thrusts from experiment to regular Workout B exercise at unchanged load and volume; no new sets or changes to Workout A.
+- 2026-12-19: Standalone core session logged: dead bugs 12/16/20, bird dogs 12/12 and first bodyweight floor glute bridges 12/12 (7 sets, 96 reported reps). Retain dead bug and bird dog targets. Glute bridges remain an optional trial at 2 x 12 pending recovery feedback; no change to weighted hip thrusts or other strength targets. No hold duration, effort, form or post-session back response reported. Next full workout A.
