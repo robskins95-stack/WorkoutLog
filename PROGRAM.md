@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-18 from the existing program and completed sessions through 2026-12-18. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-18 (B). Last core work: 2026-12-18. Last standalone core session: 2026-12-13. Last program review: 2026-12-18.
+Last strength workout reflected in the baseline: 2026-12-18 (B). Last core work: 2026-12-18. Last standalone core session: 2026-12-13. Last program review: 2026-12-19.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-18) was B (27 exercise sets, 324 reported repetitions and 90 seconds of farmer carries including later core work); next full workout is A.
 
@@ -30,7 +30,7 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 | Standing supinated dumbbell curl (temporary neutral-grip substitution preferred) | 22.5 baseline; temporarily 15 maximum if pain-free | 1–2 x 10–12; avoid painful palm-forward near-extended position; omit if painful |
 | Lying dumbbell triceps extension | 15; defer 17.5 trial pending elbow recovery | 15 x 12–15 for 2 sets only if elbows comfortable; omit if painful |
 | Farmer carry | 45 | 2 x 45–60 sec; 45 sec is the current reliable target; extend only if grip and posture allow |
-| Hip thrust (experimental; not yet permanent) | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12 only if today's and next-session back response and form are comfortable; use unweighted only or omit if needed |
+| Hip thrust | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12 at 20 lb if comfortable and controlled; use unweighted only or omit if needed |
 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and shared row sets at current loads reflect the completed December 14 and 18 B sessions. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
 
@@ -76,6 +76,8 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - December 18 elbow follow-up (latest precaution): right elbow discomfort from last week resolved; left has slight lingering discomfort only in palm-forward near-full extension. Slight discomfort during press setup, no pain during pressing. No diagnosis established. Keep flat and incline press loads unchanged only if setup and reps are comfortable; try neutral grip while positioning the weights, rotating only once safely supported; reduce load or omit if setup still provokes pain. Favor neutral-grip/hammer curls at no more than 15 lb, avoid provoking symptoms and omit direct curls if painful; no heavier curl or triceps trial yet. Reassess recovery and seek assessment if symptoms worsen or stop improving. These are temporary modifications, not permanent exercise changes.
 
+- December 19 hip thrust follow-up: after the December 18 trial, user reports no back pain the following day and endorses hip thrusts. Adopt hip thrusts as a regular Workout B exercise (working prescription above); repeat the same bodyweight warm-up and 20 lb total x 2 x 12 next B. Consolidate technique and recovery before increasing load or volume; no change to Workout A. No additional workout or sets reported.
+
 ## Revision history
 
 - 2026-11-27: Established revised six-weighted-exercise A/B program.
@@ -113,3 +115,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-18: Follow-up confirmed hip thrust reps were intentionally capped to monitor delayed back tolerance; hold 20 lb x 2 x 12 after unweighted practice if comfortable next B. Dead bugs and bird dogs may follow later, not recorded as completed. No new sets logged.
 - 2026-12-18: Follow-up confirmed back felt fine during hip thrusts; delayed response pending. Right elbow pain has resolved; mild positional left elbow discomfort persists with palm forward and near full extension, including press setup but not pressing itself. Updated temporary elbow precautions; no new sets or core work reported.
 - 2026-12-18: Reconciled later same-day core work with Workout B: dead bugs 12/16/20 (48 total alternating reps) and bird dogs 12/12 (24 reported reps; counting convention and hold duration not confirmed). Updated session total to 27 exercise sets and 324 reported reps plus 90 seconds farmer carries. Retain core and strength prescriptions; next full workout A. No new symptom or form assessment inferred.
+- 2026-12-19: Next-day follow-up for December 18: no back pain reported; user endorses hip thrusts. Promote hip thrusts from experiment to regular Workout B exercise at unchanged load and volume; no new sets or changes to Workout A.
