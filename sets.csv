@@ -466,4 +466,4 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-19,20261219-01,bird_dog,1,both,,12,,,,,
 2026-12-19,20261219-01,bird_dog,2,both,,12,,,,,Hold duration not reported
 2026-12-19,20261219-01,glute_bridge,1,both,,12,,,,,First unweighted floor-bridge trial
-2026-12-19,20261219-01,glute_bridge,2,both,,12,,,,,Effort and back response not reported
+2026-12-19,20261219-01,glute_bridge,2,both,,12,,,easy,,Overall effort easy; intentionally focused on glutes; back response not reported
