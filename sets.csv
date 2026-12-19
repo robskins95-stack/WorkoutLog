@@ -452,7 +452,7 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-18,20261218-01,lying_dumbbell_triceps_extension,2,both,15,15,,,easy,,
 2026-12-18,20261218-01,dumbbell_hip_thrust,1,both,,12,,,,,First trial; bodyweight practice set
 2026-12-18,20261218-01,dumbbell_hip_thrust,2,both,20,12,,,,,
-2026-12-18,20261218-01,dumbbell_hip_thrust,3,both,20,12,,,easy,,Overall effort easy; trial; 20 lb total external resistance per single-dumbbell prescription; follow-up: user could have completed more reps but intentionally capped at 12 to assess delayed back response; delayed back tolerance not yet established; follow-up confirmed back felt fine during thrusts
+2026-12-18,20261218-01,dumbbell_hip_thrust,3,both,20,12,,,easy,,Overall effort easy; trial; 20 lb total external resistance per single-dumbbell prescription; follow-up: user could have completed more reps but intentionally capped at 12 to assess delayed back response; follow-up confirmed back felt fine during thrusts; December 19 follow-up: no back pain reported the next day; user endorses hip thrusts
 2026-12-18,20261218-01,farmer_carry,1,both,45,,45,,moderate,,
 2026-12-18,20261218-01,farmer_carry,2,both,45,,45,,moderate,,
 2026-12-18,20261218-01,dead_bug,1,both,,12,,,,,Later same day; usual total alternating repetitions
