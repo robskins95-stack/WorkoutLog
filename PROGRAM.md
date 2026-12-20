@@ -15,7 +15,7 @@ Alternate A and B on strength-training days, usually leaving at least one recove
 | Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–12; omit if painful |
 | Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
-| Dumbbell shrug | 20 or conditional 25 | 2 x 12–15. Repeat 25 only if December 20 was free of shaking and discomfort. Otherwise use 20 if symptom-free. |
+| Dumbbell shrug | 25 | 2 x 12–15 if comfortable. Use a brief gentle squeeze and stop if shaking returns. |
 | Hip thrust (A trial) | 20 total | 2 x 12–15 if recovery is good. Reassess after delayed back feedback. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
@@ -124,4 +124,6 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - 2026-12-20: Workout A core and squats. Squats 5 x 12, dead bugs 12/12/14 with a three-count bottom pause (much tougher), bird dogs 3 x 12. Five-count bird dog hold confirmed as default.
 
-- 2026-12-20: Completed Workout A. Bench 40 x 3 x 12 moderate-hard and shoulder press 30 x 2 x 12 moderate both felt easier than December 16. Rows 50 x 3 x 12 moderate. Keep these loads and aim to repeat. Lateral raises 12.5 x 2 x 12 hard, hold. Hammer curls 15 x 2 x 12 easy. Left elbow improving, retain temporary neutral grip and 15 lb ceiling with comfortable setup and reps. Shrugs 25 x 2 x 15 easy-moderate, shaking status unknown. Suitcase carry 45 x 2 x 45 sec, retain. Hip thrusts 20 total x 2 x 15 easy, first A trial. Next B use the table above, keeping hip thrusts at 20 pending back response. No other B changes.
+- 2026-12-20: Completed Workout A. Bench 40 x 3 x 12 moderate-hard and shoulder press 30 x 2 x 12 moderate both felt easier than December 16. Rows 50 x 3 x 12 moderate. Keep these loads and aim to repeat. Lateral raises 12.5 x 2 x 12 hard, hold. Hammer curls 15 x 2 x 12 easy. Left elbow improving, retain temporary neutral grip and 15 lb ceiling with comfortable setup and reps. Shrugs 25 x 2 x 15 easy-moderate, no shaking confirmed on follow-up. Suitcase carry 45 x 2 x 45 sec, retain. Hip thrusts 20 total x 2 x 15 easy, first A trial. Next B use the table above, keeping hip thrusts at 20 pending next-day recovery. No other B changes.
+
+- 2026-12-20 follow-up: Back feels great after training. Keep hip thrusts at 20 lb total for 2 x 12–15 in B. Keep A provisional pending next-day feedback. No shaking on either 25 lb shrug set. Repeat 25 lb next A if comfortable. Excessive squeezing is a possible explanation suggested by the user for earlier shaking. No new sets.
