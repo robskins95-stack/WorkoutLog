@@ -1,10 +1,10 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-18 from the existing program and completed sessions through 2026-12-18. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-20 from the existing program and completed sessions through 2026-12-20. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-18 (B). Last core work: 2026-12-20. Last standalone core session: 2026-12-19. Last program review: 2026-12-20. Workout A in progress.
+Last strength workout reflected in the baseline: 2026-12-20 (A). Last core work: 2026-12-20. Last standalone core session: 2026-12-19. Last program review: 2026-12-20.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. The latest logged strength workout (2026-12-18) was B (27 exercise sets, 324 reported repetitions and 90 seconds of farmer carries including later core work); next full workout is A.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A completed December 20. Next full workout is B.
 
 ## Workout A — Flat bench
 
@@ -15,10 +15,11 @@ Alternate A and B on strength-training days, usually leaving at least one recove
 | Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–12; omit if painful |
 | Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
-| Dumbbell shrug | 20 | 2 x 12–15, only if symptom-free |
+| Dumbbell shrug | 20 or conditional 25 | 2 x 12–15. Repeat 25 only if December 20 was free of shaking and discomfort. Otherwise use 20 if symptom-free. |
+| Hip thrust (A trial) | 20 total | 2 x 12–15 if recovery is good. Reassess after delayed back feedback. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
-Dumbbell shrugs are now an established Workout A exercise at the user's request on December 8, bringing A to seven weighted exercises. Completed 35 lb x 12/12 on December 3 at moderate effort with head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. On December 8 completed 20 lb x 12/12 at easy-ish effort; follow-up confirmed no shaking unless tensing very hard at the top. On December 12 completed 20 lb x 12/15 easy; follow-up confirmed no shaking. Hold 20 lb for 2 x 12–15 only if symptom-free; start unloaded, use a smooth natural elevation with a brief non-maximal squeeze, keep neck neutral and breathe normally. Do not deliberately reproduce shaking. Stop if shaking occurs with normal controlled repetitions; seek medical assessment if recurrent or occurring outside exercise. Require comfortable symptom-free sets before considering progression.
+Dumbbell shrugs are now an established Workout A exercise at the user's request on December 8, bringing A to seven weighted exercises. Completed 35 lb x 12/12 on December 3 at moderate effort with head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. On December 8 completed 20 lb x 12/12 at easy-ish effort; follow-up confirmed no shaking unless tensing very hard at the top. On December 12 completed 20 lb x 12/15 easy; follow-up confirmed no shaking. Follow the conditional load above. Start unloaded, use a smooth natural elevation with a brief non-maximal squeeze, keep neck neutral and breathe normally. Do not deliberately reproduce shaking. Stop if shaking occurs with normal controlled repetitions; seek medical assessment if recurrent or occurring outside exercise. Require comfortable symptom-free sets before considering progression.
 
 ## Workout B — Incline bench
 
@@ -30,7 +31,7 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 | Standing supinated dumbbell curl (temporary neutral-grip substitution preferred) | 22.5 baseline; temporarily 15 maximum if pain-free | 1–2 x 10–12; avoid painful palm-forward near-extended position; omit if painful |
 | Lying dumbbell triceps extension | 15; defer 17.5 trial pending elbow recovery | 15 x 12–15 for 2 sets only if elbows comfortable; omit if painful |
 | Farmer carry | 45 | 2 x 45–60 sec; 45 sec is the current reliable target; extend only if grip and posture allow |
-| Hip thrust | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12 at 20 lb if comfortable and controlled; use unweighted only or omit if needed |
+| Hip thrust | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12–15 at 20 lb if comfortable and controlled; use unweighted only or omit if needed |
 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and shared row sets at current loads reflect the completed December 14 and 18 B sessions. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
 
@@ -39,7 +40,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: For the three-count bottom pause trial, aim for 3 x 12 with steady lumbar position and normal breathing. For regular reps aim for 12/16/20 total alternating repetitions if form, recovery and back comfort remain good; 3 x 12–16 or 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported. December 13 repeated 12/16/20 (48 total); retain the current target range and do not increase volume yet. Follow-up: felt good; final few reps tough but good form; slightly winded with recovery in about 10 seconds. No specific back symptom assessment reported.
 - Bird dogs: Assume a five-count hold on every rep unless otherwise specified from December 20 onward. Keep 2 x 12 as baseline with a third set optional if controlled and recovered; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
-- Glute bridges (optional recovery-day trial): bodyweight only, 2 x 12 with shoulders on the floor; repeat only if form and recovery are comfortable. Avoid lumbar hyperextension, hold briefly and lower under control; keep well short of muscular failure. First trial completed December 19; overall easy with deliberate focus on glute engagement; back response pending. Do not increase volume or add load yet; weighted hip thrusts remain Workout B only.
+- Glute bridges (optional recovery-day trial): bodyweight only, 2 x 12 with shoulders on the floor; repeat only if form and recovery are comfortable. Avoid lumbar hyperextension, hold briefly and lower under control; keep well short of muscular failure. First trial completed December 19; overall easy with deliberate focus on glute engagement; back response pending. Do not increase volume or add load yet; weighted hip thrusts are regular on B and provisional on A.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
 
@@ -121,4 +122,6 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-19: Glute bridge trial follow-up: user reports easy effort and deliberate focus on glutes; actual muscle sensation and back response not yet reported. Retain optional bodyweight 2 x 12 trial without progression pending recovery feedback; no new sets.
 - 2026-12-19: Dead bug follow-up: user reports really feeling the exercise especially after the 20-rep set. Retain 12/16/20 conditional on controlled form and comfortable recovery; no need to increase repetitions. Exact effort, location of sensation and form not reported; no additional sets.
 
-- 2026-12-20: Workout A underway. Squats 5 x 12, dead bugs 12/12/14 with a three-count bottom pause (much tougher), bird dogs 3 x 12. Five-count bird dog hold confirmed as default. Weighted work pending.
+- 2026-12-20: Workout A core and squats. Squats 5 x 12, dead bugs 12/12/14 with a three-count bottom pause (much tougher), bird dogs 3 x 12. Five-count bird dog hold confirmed as default.
+
+- 2026-12-20: Completed Workout A. Bench 40 x 3 x 12 moderate-hard and shoulder press 30 x 2 x 12 moderate both felt easier than December 16. Rows 50 x 3 x 12 moderate. Keep these loads and aim to repeat. Lateral raises 12.5 x 2 x 12 hard, hold. Hammer curls 15 x 2 x 12 easy. Left elbow improving, retain temporary neutral grip and 15 lb ceiling with comfortable setup and reps. Shrugs 25 x 2 x 15 easy-moderate, shaking status unknown. Suitcase carry 45 x 2 x 45 sec, retain. Hip thrusts 20 total x 2 x 15 easy, first A trial. Next B use the table above, keeping hip thrusts at 20 pending back response. No other B changes.
