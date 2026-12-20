@@ -467,3 +467,14 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-19,20261219-01,bird_dog,2,both,,12,,,,,Hold duration not reported
 2026-12-19,20261219-01,glute_bridge,1,both,,12,,,,,First unweighted floor-bridge trial
 2026-12-19,20261219-01,glute_bridge,2,both,,12,,,easy,,Overall effort easy; intentionally focused on glutes; back response not reported
+2026-12-20,20261220-01,bodyweight_squat,1,both,,12,,,,,
+2026-12-20,20261220-01,bodyweight_squat,2,both,,12,,,,,
+2026-12-20,20261220-01,bodyweight_squat,3,both,,12,,,,,
+2026-12-20,20261220-01,bodyweight_squat,4,both,,12,,,,,
+2026-12-20,20261220-01,bodyweight_squat,5,both,,12,,,,,
+2026-12-20,20261220-01,dead_bug,1,both,,12,,,,,Three-count pause at bottom of each rep. Much tougher overall.
+2026-12-20,20261220-01,dead_bug,2,both,,12,,,,,Three-count pause at bottom of each rep. Much tougher overall.
+2026-12-20,20261220-01,dead_bug,3,both,,14,,,,,Three-count pause at bottom of each rep. Much tougher overall.
+2026-12-20,20261220-01,bird_dog,1,both,,12,,,,,Five-count hold per rep
+2026-12-20,20261220-01,bird_dog,2,both,,12,,,,,Five-count hold per rep
+2026-12-20,20261220-01,bird_dog,3,both,,12,,,,,Five-count hold per rep
