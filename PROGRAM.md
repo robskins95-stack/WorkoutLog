@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-20 from the existing program and completed sessions through 2026-12-20. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-20 (A). Last core work: 2026-12-20. Last standalone core session: 2026-12-19. Last program review: 2026-12-20.
+Last strength workout reflected in the baseline: 2026-12-20 (A). Last core work: 2026-12-20. Last standalone core session: 2026-12-19. Last program review: 2026-12-21.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A completed December 20. Next full workout is B.
 
@@ -16,7 +16,7 @@ Alternate A and B on strength-training days, usually leaving at least one recove
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–12; omit if painful |
 | Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
 | Dumbbell shrug | 25 | 2 x 12–15 if comfortable. Use a brief gentle squeeze and stop if shaking returns. |
-| Hip thrust (A trial) | 20 total | 2 x 12–15 if recovery is good. Reassess after delayed back feedback. |
+| Hip thrust (A trial) | 20 total | 2 x 12–15 if recovery is good. Repeat the trial at this load if comfortable and controlled. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
 Dumbbell shrugs are now an established Workout A exercise at the user's request on December 8, bringing A to seven weighted exercises. Completed 35 lb x 12/12 on December 3 at moderate effort with head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. On December 8 completed 20 lb x 12/12 at easy-ish effort; follow-up confirmed no shaking unless tensing very hard at the top. On December 12 completed 20 lb x 12/15 easy; follow-up confirmed no shaking. Follow the conditional load above. Start unloaded, use a smooth natural elevation with a brief non-maximal squeeze, keep neck neutral and breathe normally. Do not deliberately reproduce shaking. Stop if shaking occurs with normal controlled repetitions; seek medical assessment if recurrent or occurring outside exercise. Require comfortable symptom-free sets before considering progression.
@@ -127,3 +127,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-20: Completed Workout A. Bench 40 x 3 x 12 moderate-hard and shoulder press 30 x 2 x 12 moderate both felt easier than December 16. Rows 50 x 3 x 12 moderate. Keep these loads and aim to repeat. Lateral raises 12.5 x 2 x 12 hard, hold. Hammer curls 15 x 2 x 12 easy. Left elbow improving, retain temporary neutral grip and 15 lb ceiling with comfortable setup and reps. Shrugs 25 x 2 x 15 easy-moderate, no shaking confirmed on follow-up. Suitcase carry 45 x 2 x 45 sec, retain. Hip thrusts 20 total x 2 x 15 easy, first A trial. Next B use the table above, keeping hip thrusts at 20 pending next-day recovery. No other B changes.
 
 - 2026-12-20 follow-up: Back feels great after training. Keep hip thrusts at 20 lb total for 2 x 12–15 in B. Keep A provisional pending next-day feedback. No shaking on either 25 lb shrug set. Repeat 25 lb next A if comfortable. Excessive squeezing is a possible explanation suggested by the user for earlier shaking. No new sets.
+- 2026-12-21: No soreness the morning after Workout A. Rob reports no back or abdominal issues for weeks, possibly over a month. Repeat the provisional A hip thrust at 20 lb total for 2 x 12–15. Workout B unchanged. No new exercise reported.
