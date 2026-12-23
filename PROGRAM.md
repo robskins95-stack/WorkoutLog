@@ -135,3 +135,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-22 follow-up: Rob felt fine but still short of 100%. Exact area unspecified. Maintain temporary elbow precautions. Repeat 15 lb hammer curls and triceps extensions only if comfortable from setup through reps. Defer heavier trials until fully comfortable during and after training.
 
 - 2026-12-22 core follow-up: Strong abdominal fatigue with 3 x 12 three-count dead bugs. Keep this target when recovered. Skip direct ab work on the next recovery day if still fatigued.
+
+- 2026-12-22 mobility observation: Before bird dogs, Rob has started doing an extended child’s pose. With arms reaching forward and head on the floor, he can now bring his hips nearly to his heels. This position was out of reach for a long time. Self-reported reference point only. No timed hold or set count reported.
