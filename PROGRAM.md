@@ -1,8 +1,8 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-22. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-23. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-22 (B). Last core work: 2026-12-22. Last standalone core session: 2026-12-21. Last program review: 2026-12-22.
+Last strength workout reflected in the baseline: 2026-12-22 (B). Last core work: 2026-12-23. Last standalone core session: 2026-12-23. Last program review: 2026-12-23.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B completed December 22. Next full workout is A.
 
@@ -137,3 +137,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-22 core follow-up: Strong abdominal fatigue with 3 x 12 three-count dead bugs. Keep this target when recovered. Skip direct ab work on the next recovery day if still fatigued.
 
 - 2026-12-22 mobility observation: Before bird dogs, Rob has started doing an extended child’s pose. With arms reaching forward and head on the floor, he can now bring his hips nearly to his heels. This position was out of reach for a long time. Self-reported reference point only. No timed hold or set count reported.
+
+- 2026-12-23 recovery day. Bodyweight squats 12/15, bird dogs 12/16 with five-count holds and dead bugs 12/12 with three-count pauses. Keep Workout A next and retain current targets. Use two sets of 12 paused dead bugs if still fatigued, returning to three when recovered.
