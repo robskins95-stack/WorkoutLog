@@ -133,3 +133,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-22: Workout B completed with 26 sets including two 60-second carries. Next A repeat flat press 40 lb and rows 50 lb for 3 x 10–12 each. Keep the provisional hip thrust at 20 lb total for 2 x 15 if comfortable. Keep arm work at 15 lb with hammer grip for curls while recovery remains incomplete. Next B repeat incline 35 lb for 3 x 10–12. Reverse flyes reached 2 x 15 at 10 lb twice and felt easy today, so allow the one-set trial above with no swinging or loss of range. Bird dogs reached 16/16 with five-count holds. Keep paused dead bugs at 3 x 12. Other targets unchanged.
 
 - 2026-12-22 follow-up: Rob felt fine but still short of 100%. Exact area unspecified. Maintain temporary elbow precautions. Repeat 15 lb hammer curls and triceps extensions only if comfortable from setup through reps. Defer heavier trials until fully comfortable during and after training.
+
+- 2026-12-22 core follow-up: Strong abdominal fatigue with 3 x 12 three-count dead bugs. Keep this target when recovered. Skip direct ab work on the next recovery day if still fatigued.
