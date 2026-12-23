@@ -1,10 +1,10 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-20 from the existing program and completed sessions through 2026-12-20. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-22. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-20 (A). Last core work: 2026-12-21. Last standalone core session: 2026-12-21. Last program review: 2026-12-21.
+Last strength workout reflected in the baseline: 2026-12-22 (B). Last core work: 2026-12-22. Last standalone core session: 2026-12-21. Last program review: 2026-12-22.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A completed December 20. Next full workout is B.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B completed December 22. Next full workout is A.
 
 ## Workout A — Flat bench
 
@@ -27,10 +27,10 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 | --- | ---: | --- |
 | Incline dumbbell bench press (25-degree incline) | 35 | 3 x 10–12 if recovered and controlled; stop at two if needed |
 | Chest-supported dumbbell row | 50 | 3 x 10–12 if recovered and controlled; 45 lb back-off or omit third set if needed |
-| Chest-supported dumbbell reverse fly | 10 | 2 x 12–15; aim for 15/15 with controlled form |
+| Chest-supported dumbbell reverse fly | 10 baseline | If elbow and shoulder feel good and 10 lb reps were strict, trial 12.5 lb x 8–10 then 10 lb x 12–15. Otherwise repeat 10 lb x 2 x 15. |
 | Standing supinated dumbbell curl (temporary neutral-grip substitution preferred) | 22.5 baseline; temporarily 15 maximum if pain-free | 1–2 x 10–12; avoid painful palm-forward near-extended position; omit if painful |
 | Lying dumbbell triceps extension | 15; defer 17.5 trial pending elbow recovery | 15 x 12–15 for 2 sets only if elbows comfortable; omit if painful |
-| Farmer carry | 45 | 2 x 45–60 sec; 45 sec is the current reliable target; extend only if grip and posture allow |
+| Farmer carry | 45 | 2 x 45–60 sec; aim for 60 sec both rounds if grip and posture allow |
 | Hip thrust | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12–15 at 20 lb if comfortable and controlled; use unweighted only or omit if needed |
 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and shared row sets at current loads reflect the completed December 14 and 18 B sessions. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
@@ -39,7 +39,7 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: For the three-count bottom pause trial, aim for 3 x 12 with steady lumbar position and normal breathing. For regular reps aim for 12/16/20 total alternating repetitions if form, recovery and back comfort remain good; 3 x 12–16 or 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported. December 13 repeated 12/16/20 (48 total); retain the current target range and do not increase volume yet. Follow-up: felt good; final few reps tough but good form; slightly winded with recovery in about 10 seconds. No specific back symptom assessment reported.
-- Bird dogs: Assume a five-count hold on every rep unless otherwise specified from December 20 onward. Keep 2 x 12 as baseline with a third set optional if controlled and recovered; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
+- Bird dogs: Assume a five-count hold on every rep unless otherwise specified from December 20 onward. Keep 2 x 12 as baseline and allow up to 16 per set if steady and recovered; exact per-side counting convention is not confirmed. Maintain level hips and normal breathing; shorten the hold if control deteriorates.
 - Glute bridges (optional recovery-day trial): bodyweight only, 2 x 12 with shoulders on the floor; repeat only if form and recovery are comfortable. Avoid lumbar hyperextension, hold briefly and lower under control; keep well short of muscular failure. First trial completed December 19; overall easy with deliberate focus on glute engagement; back response pending. Do not increase volume or add load yet; weighted hip thrusts are regular on B and provisional on A.
 - Core work may be completed separately from the strength workout. Recovery-day core is also an option.
 - Warm up with light sets as needed. All dumbbell weights are per dumbbell unless explicitly indicated otherwise.
@@ -129,3 +129,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-20 follow-up: Back feels great after training. Keep hip thrusts at 20 lb total for 2 x 12–15 in B. Keep A provisional pending next-day feedback. No shaking on either 25 lb shrug set. Repeat 25 lb next A if comfortable. Excessive squeezing is a possible explanation suggested by the user for earlier shaking. No new sets.
 - 2026-12-21: No soreness the morning after Workout A. Rob reports no back or abdominal issues for weeks, possibly over a month. Repeat the provisional A hip thrust at 20 lb total for 2 x 12–15. Workout B unchanged.
 - 2026-12-21: Recovery session with bodyweight squats 2 x 12, dead bugs 2 x 12 with 3-second pauses, bird dogs 2 x 12 with 5-second pauses and glute bridges 2 x 15 with 5-second pauses. Keep bridges optional at 2 x 12 with brief holds pending next-day recovery. Rob reported that the bridges felt good and he felt his glutes working. Workout B remains next with unchanged targets.
+
+- 2026-12-22: Workout B completed with 26 sets including two 60-second carries. Next A repeat flat press 40 lb and rows 50 lb for 3 x 10–12 each. Keep the provisional hip thrust at 20 lb total for 2 x 15 if comfortable. Keep arm work at 15 lb with hammer grip for curls pending elbow feedback. Next B repeat incline 35 lb for 3 x 10–12. Reverse flyes reached 2 x 15 at 10 lb twice and felt easy today, so allow the one-set trial above with no swinging or loss of range. Bird dogs reached 16/16 with five-count holds. Keep paused dead bugs at 3 x 12. Other targets unchanged.
