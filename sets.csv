@@ -538,3 +538,21 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-23,20261223-01,bird_dog,2,both,,16,,,,,5-count hold per rep
 2026-12-23,20261223-01,dead_bug,1,both,,12,,,,,3-count pause per rep
 2026-12-23,20261223-01,dead_bug,2,both,,12,,,,,3-count pause per rep
+2026-12-24,20261224-01,flat_dumbbell_bench_press,1,both,40,12,,,hard,,
+2026-12-24,20261224-01,flat_dumbbell_bench_press,2,both,40,12,,,hard,,
+2026-12-24,20261224-01,chest_supported_dumbbell_row,1,both,50,15,,,moderate-hard,,
+2026-12-24,20261224-01,chest_supported_dumbbell_row,2,both,50,15,,,moderate-hard,,
+2026-12-24,20261224-01,seated_dumbbell_shoulder_press,1,both,30,12,,,hard,,
+2026-12-24,20261224-01,seated_dumbbell_shoulder_press,2,both,30,12,,,hard,,
+2026-12-24,20261224-01,seated_hammer_curl,1,both,15,15,,,easy,,
+2026-12-24,20261224-01,seated_hammer_curl,2,both,15,15,,,easy,,
+2026-12-24,20261224-01,dumbbell_shrug,1,both,30,15,,,easy,,
+2026-12-24,20261224-01,dumbbell_shrug,2,both,30,15,,,easy,,
+2026-12-24,20261224-01,dumbbell_lateral_raise,1,both,12.5,12,,,moderate-hard,,Seated
+2026-12-24,20261224-01,dumbbell_lateral_raise,2,both,12.5,12,,,moderate-hard,,Seated
+2026-12-24,20261224-01,dumbbell_hip_thrust,1,both,20,15,,,moderate,,
+2026-12-24,20261224-01,dumbbell_hip_thrust,2,both,20,15,,,moderate,,
+2026-12-24,20261224-01,suitcase_carry,1,left,45,,45,,moderate,,Left grip still limiting. 2 x 45 sec interpreted per side as programmed.
+2026-12-24,20261224-01,suitcase_carry,1,right,45,,45,,moderate,,Left grip still limiting. 2 x 45 sec interpreted per side as programmed.
+2026-12-24,20261224-01,suitcase_carry,2,left,45,,45,,moderate,,Left grip still limiting. 2 x 45 sec interpreted per side as programmed.
+2026-12-24,20261224-01,suitcase_carry,2,right,45,,45,,moderate,,Left grip still limiting. 2 x 45 sec interpreted per side as programmed.
