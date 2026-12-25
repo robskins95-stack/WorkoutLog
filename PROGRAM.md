@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-24. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-24 (A). Last core work: 2026-12-23. Last standalone core session: 2026-12-23. Last program review: 2026-12-24.
+Last strength workout reflected in the baseline: 2026-12-24 (A). Last core work: 2026-12-24. Last standalone core session: 2026-12-23. Last program review: 2026-12-24.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 24. Next full workout is B.
 
@@ -140,4 +140,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - 2026-12-23 recovery day. Bodyweight squats 12/15, bird dogs 12/16 with five-count holds and dead bugs 12/12 with three-count pauses. Keep Workout A next and retain current targets. Use two sets of 12 paused dead bugs if still fatigued, returning to three when recovered.
 
-- 2026-12-24 Workout A. Two sets each. Flat press 40 and shoulder press 30 were tough at 12, so retain loads and allow two sets if needed. Rows 50 x 15/15 at moderate to tough effort justify the conditional first-set trial on B. Seated hammer curls 15 x 15/15 easy. Keep the temporary 15 lb limit for both routines pending elbow feedback. Shrugs 30 x 15/15 easy, shaking status unreported. Lateral raises 12.5 x 12/12 moderate to tough. Keep hip thrusts at 20 total after moderate 15/15 and suitcase carries at 45 for two 45-second rounds per side given left grip. On B start farmer carries at 45 lb for 45 seconds twice, extending to 60 only with secure grip and level posture. Other B targets unchanged. No squat or core results reported.
+- 2026-12-24 Workout A. Two sets per weighted exercise. Flat press 40 and shoulder press 30 were tough at 12, so retain loads and allow two sets if needed. Rows 50 x 15/15 at moderate to tough effort justify the conditional first-set trial on B. Seated hammer curls 15 x 15/15 easy. Keep the temporary 15 lb limit for both routines pending elbow feedback. Shrugs 30 x 15/15 easy, shaking status unreported. Lateral raises 12.5 x 12/12 moderate to tough. Keep hip thrusts at 20 total after moderate 15/15 and suitcase carries at 45 for two 45-second rounds per side given left grip. On B start farmer carries at 45 lb for 45 seconds twice, extending to 60 only with secure grip and level posture. Other B targets unchanged. Completed 5 x 12 bodyweight squats, 3 x 12 dead bugs with a three-count pause and 2 x 16 bird dogs (usual five-count hold assumed). Keep these targets for B if recovered, using the existing lower ranges as needed.
