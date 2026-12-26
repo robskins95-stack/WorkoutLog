@@ -1,10 +1,12 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-24. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-26. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last strength workout reflected in the baseline: 2026-12-24 (A). Last core work: 2026-12-24. Last standalone core session: 2026-12-23. Last program review: 2026-12-24.
+Last A/B strength workout reflected in the baseline: 2026-12-24 (A). Last core work: 2026-12-26. Last standalone core session: 2026-12-23. Last program review: 2026-12-26.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 24. Next full workout is B.
+
+December 26 was a separate bodyweight session. Push-ups (10 and 9, very tough) are optional outside A/B. Next time aim for 2 x 8 with 1–2 clean reps in reserve. Allow pressing muscles to recover before B. Keep incline press at 35 lb per hand for 3 x 10–12 if recovered, stopping at two sets if needed.
 
 ## Workout A — Flat bench
 
