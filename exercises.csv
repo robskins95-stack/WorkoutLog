@@ -23,3 +23,4 @@ dumbbell_shrug,Dumbbell shrug,Dumbbells,per_dumbbell,reps,Upper trapezius,Levato
 dumbbell_hip_thrust,Hip thrust,Bodyweight or dumbbell and bench,total_external_load,reps,Glutes,Hamstrings; Core
 glute_bridge,Glute bridge,Bodyweight,bodyweight,reps,Glutes,Hamstrings; Core
 standing_hammer_curl,Standing hammer curl,Dumbbells,per_dumbbell,reps,Brachialis; Biceps,Brachioradialis; Forearms
+push_up,Push-up,Bodyweight,bodyweight,reps,Chest; Triceps,Anterior deltoids; Core
