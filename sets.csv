@@ -578,3 +578,19 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-26,20261226-01,dead_bug,3,both,,12,,,,,Three-count pause per rep
 2026-12-26,20261226-01,push_up,1,both,,10,,,hard,,Very tough. Elbow felt good. No plus. Chest stopped just short of the floor.
 2026-12-26,20261226-01,push_up,2,both,,9,,,hard,,Very tough. Elbow felt good. No plus. Chest stopped just short of the floor.
+2026-12-27,20261227-01,incline_dumbbell_bench_press,1,both,35,12,,,moderate-hard,,
+2026-12-27,20261227-01,incline_dumbbell_bench_press,2,both,35,12,,,moderate-hard,,
+2026-12-27,20261227-01,incline_dumbbell_bench_press,3,both,35,11,,,moderate-hard,,
+2026-12-27,20261227-01,chest_supported_dumbbell_row,1,both,52.5,12,,,moderate,,
+2026-12-27,20261227-01,chest_supported_dumbbell_row,2,both,52.5,12,,,moderate,,
+2026-12-27,20261227-01,chest_supported_dumbbell_row,3,both,52.5,12,,,moderate,,
+2026-12-27,20261227-01,chest_supported_dumbbell_reverse_fly,1,both,12.5,15,,,easy-moderate,,
+2026-12-27,20261227-01,chest_supported_dumbbell_reverse_fly,2,both,12.5,15,,,easy-moderate,,
+2026-12-27,20261227-01,dumbbell_curl,1,both,15,12,,,easy,,Standing curl. Grip unspecified.
+2026-12-27,20261227-01,dumbbell_curl,2,both,15,12,,,easy,,Standing curl. Grip unspecified.
+2026-12-27,20261227-01,lying_dumbbell_triceps_extension,1,both,15,15,,,easy-moderate,,
+2026-12-27,20261227-01,lying_dumbbell_triceps_extension,2,both,15,15,,,easy-moderate,,
+2026-12-27,20261227-01,dumbbell_hip_thrust,1,both,30,15,,,moderate,,30 lb total
+2026-12-27,20261227-01,dumbbell_hip_thrust,2,both,30,15,,,moderate,,30 lb total
+2026-12-27,20261227-01,farmer_carry,1,both,45,,60,,easy-moderate,,
+2026-12-27,20261227-01,farmer_carry,2,both,45,,60,,easy-moderate,,
