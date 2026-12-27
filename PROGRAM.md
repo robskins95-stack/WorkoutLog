@@ -1,24 +1,24 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-26. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-27. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-24 (A). Last core work: 2026-12-26. Last standalone core session: 2026-12-23. Last program review: 2026-12-26.
+Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-26. Last standalone core session: 2026-12-23. Last program review: 2026-12-27.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 24. Next full workout is B.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B logged December 27. Next full workout is A.
 
-December 26 was a separate bodyweight session. Push-ups (10 and 9, very tough) are optional outside A/B. Next time aim for 2 x 8 with 1–2 clean reps in reserve. Allow pressing muscles to recover before B. Keep incline press at 35 lb per hand for 3 x 10–12 if recovered, stopping at two sets if needed.
+Push-ups are optional outside A/B. Aim for 2 x 8 with 1–2 clean reps in reserve and allow recovery before pressing.
 
 ## Workout A — Flat bench
 
 | Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
 | Flat dumbbell bench press | 40 | Aim for 3 x 10–12 (12 each if controlled); stop at two if recovery or form warrants |
-| Chest-supported dumbbell row | 50 | 3 x 10–12 at 50. Next B only, if the 15s were strict and elbow and grip feel good, try 52.5 x 8–10 for set one, then 50 x 10–12 for two sets. Drop to 45 or stop early if needed. |
+| Chest-supported dumbbell row | 52.5 | Repeat 3 x 10–12 if strict and comfortable for elbow and grip. Use 50 if needed. |
 | Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–15 at 15; omit if painful |
 | Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
 | Dumbbell shrug | 25 baseline, 30 conditional | Repeat 30 for 2 x 12–15 only if last session was comfortable and shake-free. Otherwise use 25 if comfortable. Use a brief gentle squeeze and stop if shaking returns. |
-| Hip thrust (A trial) | 20 total | 2 x 12–15 if recovery is good. Repeat the trial at this load if comfortable and controlled. |
+| Hip thrust (A trial) | 30 total conditional | 2 x 12–15 only if back feels good after B and warm-up is comfortable. Otherwise use 20 if comfortable or omit. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
 Dumbbell shrugs are now an established Workout A exercise at the user's request on December 8, bringing A to seven weighted exercises. Completed 35 lb x 12/12 on December 3 at moderate effort with head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. On December 8 completed 20 lb x 12/12 at easy-ish effort; follow-up confirmed no shaking unless tensing very hard at the top. On December 12 completed 20 lb x 12/15 easy; follow-up confirmed no shaking. Follow the conditional load above. Start unloaded, use a smooth natural elevation with a brief non-maximal squeeze, keep neck neutral and breathe normally. Do not deliberately reproduce shaking. Stop if shaking occurs with normal controlled repetitions; seek medical assessment if recurrent or occurring outside exercise. Require comfortable symptom-free sets before considering progression.
@@ -28,12 +28,12 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 | Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
 | Incline dumbbell bench press (25-degree incline) | 35 | 3 x 10–12 if recovered and controlled; stop at two if needed |
-| Chest-supported dumbbell row | 50 | 3 x 10–12 at 50. Next B only, if the 15s were strict and elbow and grip feel good, try 52.5 x 8–10 for set one, then 50 x 10–12 for two sets. Drop to 45 or stop early if needed. |
-| Chest-supported dumbbell reverse fly | 10 baseline | If elbow and shoulder feel good and 10 lb reps were strict, trial 12.5 lb x 8–10 then 10 lb x 12–15. Otherwise repeat 10 lb x 2 x 15. |
+| Chest-supported dumbbell row | 52.5 | Repeat 3 x 10–12 if strict and comfortable for elbow and grip. Use 50 if needed. |
+| Chest-supported dumbbell reverse fly | 12.5 | Repeat 2 x 12–15 if controlled and comfortable. Use 10 if range or control suffers. |
 | Standing supinated dumbbell curl (temporary neutral-grip substitution preferred) | 22.5 baseline; temporarily 15 maximum if pain-free | 1–2 x 10–12; avoid painful palm-forward near-extended position; omit if painful |
 | Lying dumbbell triceps extension | 15; defer 17.5 trial pending elbow recovery | 15 x 12–15 for 2 sets only if elbows comfortable; omit if painful |
 | Farmer carry | 45 | 2 x 45–60 sec; aim for 60 sec both rounds if grip and posture allow |
-| Hip thrust | Bodyweight then 20 lb total (one dumbbell) | 1 x 12 unweighted, then 2 x 12–15 at 20 lb if comfortable and controlled; use unweighted only or omit if needed |
+| Hip thrust | Bodyweight then 30 total conditional | 1 x 12 unweighted then 2 x 12–15 at 30 total if well tolerated during and after training. Return to 20 if needed or omit if painful. |
 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and shared row sets at current loads reflect the completed December 14 and 18 B sessions. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
 
@@ -143,3 +143,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-23 recovery day. Bodyweight squats 12/15, bird dogs 12/16 with five-count holds and dead bugs 12/12 with three-count pauses. Keep Workout A next and retain current targets. Use two sets of 12 paused dead bugs if still fatigued, returning to three when recovered.
 
 - 2026-12-24 Workout A. Two sets per weighted exercise. Flat press 40 and shoulder press 30 were tough at 12, so retain loads and allow two sets if needed. Rows 50 x 15/15 at moderate to tough effort justify the conditional first-set trial on B. Seated hammer curls 15 x 15/15 easy. Keep the temporary 15 lb limit for both routines pending elbow feedback. Shrugs 30 x 15/15 easy, shaking status unreported. Lateral raises 12.5 x 12/12 moderate to tough. Keep hip thrusts at 20 total after moderate 15/15 and suitcase carries at 45 for two 45-second rounds per side given left grip. On B start farmer carries at 45 lb for 45 seconds twice, extending to 60 only with secure grip and level posture. Other B targets unchanged. Completed 5 x 12 bodyweight squats, 3 x 12 dead bugs with a three-count pause and 2 x 16 bird dogs (usual five-count hold assumed). Keep these targets for B if recovered, using the existing lower ranges as needed.
+
+- 2026-12-27 Workout B. 16 weighted sets reported. Incline 35 x 12/12/11 moderate-hard, hold. Rows 52.5 x 12/12/12 moderate and reverse flyes 12.5 x 15/15 easy-moderate exceeded the one-set trials. Repeat as above before further progression. Standing curls 15 x 12/12 easy, grip unspecified. Extensions 15 x 15/15 easy-moderate. Keep temporary arm precautions pending elbow feedback. Hip thrusts 30 total x 15/15 moderate, up from 20. Check delayed back response before repeating. Farmer carries 45 x 60/60 sec easy-moderate, repeat. Keep remaining A targets unchanged. No squat, core, warm-up, form or symptom details reported.
