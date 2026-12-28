@@ -18,7 +18,7 @@ Push-ups are optional outside A/B. Aim for 2 x 8 with 1–2 clean reps in reserv
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–15 at 15; omit if painful |
 | Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
 | Dumbbell shrug | 25 baseline, 30 conditional | Repeat 30 for 2 x 12–15 only if last session was comfortable and shake-free. Otherwise use 25 if comfortable. Use a brief gentle squeeze and stop if shaking returns. |
-| Hip thrust (A trial) | 30 total conditional | 2 x 12–15 only if back feels good after B and warm-up is comfortable. Otherwise use 20 if comfortable or omit. |
+| Hip thrust (A trial) | 30 total | Warm up with 12 bodyweight reps. If comfortable, repeat 2 x 12–15 at 30 lb total. Otherwise use 20 if comfortable or omit. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
 
 Dumbbell shrugs are now an established Workout A exercise at the user's request on December 8, bringing A to seven weighted exercises. Completed 35 lb x 12/12 on December 3 at moderate effort with head/upper-body shaking at the top from the first rep, resolving immediately on lowering, without discomfort. On December 8 completed 20 lb x 12/12 at easy-ish effort; follow-up confirmed no shaking unless tensing very hard at the top. On December 12 completed 20 lb x 12/15 easy; follow-up confirmed no shaking. Follow the conditional load above. Start unloaded, use a smooth natural elevation with a brief non-maximal squeeze, keep neck neutral and breathe normally. Do not deliberately reproduce shaking. Stop if shaking occurs with normal controlled repetitions; seek medical assessment if recurrent or occurring outside exercise. Require comfortable symptom-free sets before considering progression.
@@ -151,3 +151,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-27 Workout B completed with 26 sets including two farmer carries. Added 5 x 12 bodyweight squats, 2 x 16 bird dogs with five-count holds and 3 x 12 dead bugs with three-count pauses. Repeat these targets next A if recovered. No increase in volume. Hip thrust load remains conditional on next-day back comfort.
 
 - 2026-12-28 recovery day. Bodyweight squats 5 x 12, bird dogs 3 x 16 with five-count holds and dead bugs 2 x 12 with three-count pauses. Keep the extra bird dog set optional. For Workout A aim for 5 x 12 squats, 2 x 16 bird dogs and 3 x 12 paused dead bugs if recovered. Check back comfort before repeating 30 lb hip thrusts.
+
+- 2026-12-28 follow-up. Rob reports his back feels great with no issues the day after 30 lb total hip thrusts for 2 x 15. Repeat 30 lb total next A if the warm-up feels comfortable. Keep A provisional and B unchanged.
