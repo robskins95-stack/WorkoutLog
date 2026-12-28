@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-27. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-26. Last standalone core session: 2026-12-23. Last program review: 2026-12-27.
+Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-27. Last standalone core session: 2026-12-23. Last program review: 2026-12-27.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B logged December 27. Next full workout is A.
 
@@ -144,6 +144,8 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - 2026-12-24 Workout A. Two sets per weighted exercise. Flat press 40 and shoulder press 30 were tough at 12, so retain loads and allow two sets if needed. Rows 50 x 15/15 at moderate to tough effort justify the conditional first-set trial on B. Seated hammer curls 15 x 15/15 easy. Keep the temporary 15 lb limit for both routines pending elbow feedback. Shrugs 30 x 15/15 easy, shaking status unreported. Lateral raises 12.5 x 12/12 moderate to tough. Keep hip thrusts at 20 total after moderate 15/15 and suitcase carries at 45 for two 45-second rounds per side given left grip. On B start farmer carries at 45 lb for 45 seconds twice, extending to 60 only with secure grip and level posture. Other B targets unchanged. Completed 5 x 12 bodyweight squats, 3 x 12 dead bugs with a three-count pause and 2 x 16 bird dogs (usual five-count hold assumed). Keep these targets for B if recovered, using the existing lower ranges as needed.
 
-- 2026-12-27 Workout B. 16 weighted sets reported. Incline 35 x 12/12/11 moderate-hard, hold. Rows 52.5 x 12/12/12 moderate and reverse flyes 12.5 x 15/15 easy-moderate exceeded the one-set trials. Repeat as above before further progression. Standing curls 15 x 12/12 easy, grip unspecified. Extensions 15 x 15/15 easy-moderate. Keep temporary arm precautions pending follow-up. Hip thrusts 30 total x 15/15 moderate, up from 20. Check delayed back response before repeating. Farmer carries 45 x 60/60 sec easy-moderate, repeat. Keep remaining A targets unchanged. No squat, core, warm-up, form or symptom details reported.
+- 2026-12-27 Workout B. 16 weighted sets plus 10 bodyweight sets reported. Incline 35 x 12/12/11 moderate-hard, hold. Rows 52.5 x 12/12/12 moderate and reverse flyes 12.5 x 15/15 easy-moderate exceeded the one-set trials. Repeat as above before further progression. Standing curls 15 x 12/12 easy, grip unspecified. Extensions 15 x 15/15 easy-moderate. Keep temporary arm precautions pending follow-up. Hip thrusts 30 total x 15/15 moderate, up from 20. Check delayed back response before repeating. Farmer carries 45 x 60/60 sec easy-moderate, repeat. Keep remaining A targets unchanged. 
 
 - 2026-12-27 follow-up. Rob reports his elbow felt good and continues to improve. Keep curls and extensions at 15 lb for now. Reassess after another comfortable session including setup and recovery. Rob expects no back pain from the 30 lb hip thrusts. Check December 28 response before repeating this load. No additional sets reported.
+
+- 2026-12-27 Workout B completed with 26 sets including two farmer carries. Added 5 x 12 bodyweight squats, 2 x 16 bird dogs with five-count holds and 3 x 12 dead bugs with three-count pauses. Repeat these targets next A if recovered. No increase in volume. Hip thrust load remains conditional on next-day back comfort.
