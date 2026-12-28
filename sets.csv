@@ -614,3 +614,6 @@ date,session_id,exercise_id,set_number,side,weight_lb,reps,duration_seconds,plan
 2026-12-28,20261228-01,bird_dog,3,both,,16,,,,,Five-count hold per rep
 2026-12-28,20261228-01,dead_bug,1,both,,12,,,,,Three-count pause per rep
 2026-12-28,20261228-01,dead_bug,2,both,,12,,,,,Three-count pause per rep
+2026-12-28,20261228-01,dead_bug,3,both,,12,,,,,Three-count pause per rep
+2026-12-28,20261228-01,glute_bridge,1,both,,15,,,,,Five-count hold per rep
+2026-12-28,20261228-01,glute_bridge,2,both,,15,,,,,Five-count hold per rep
