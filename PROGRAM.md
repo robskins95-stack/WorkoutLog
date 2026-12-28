@@ -153,3 +153,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-28 recovery day. Bodyweight squats 5 x 12, bird dogs 3 x 16 with five-count holds and dead bugs 2 x 12 with three-count pauses. Keep the extra bird dog set optional. For Workout A aim for 5 x 12 squats, 2 x 16 bird dogs and 3 x 12 paused dead bugs if recovered. Check back comfort before repeating 30 lb hip thrusts.
 
 - 2026-12-28 follow-up. Rob reports his back feels great with no issues the day after 30 lb total hip thrusts for 2 x 15. Repeat 30 lb total next A if the warm-up feels comfortable. Keep A provisional and B unchanged.
+
+- 2026-12-28 session update. Third set of 12 dead bugs with three-count pauses and two sets of 15 glute bridges with five-count holds bring the day to 13 sets and 174 reps. Keep bridges optional and leave Workout A targets unchanged, subject to recovery.
