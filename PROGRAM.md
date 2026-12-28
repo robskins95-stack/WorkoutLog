@@ -1,8 +1,8 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-27. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-28. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-27. Last standalone core session: 2026-12-23. Last program review: 2026-12-27.
+Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-28. Last standalone core session: 2026-12-28. Last program review: 2026-12-28.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B logged December 27. Next full workout is A.
 
@@ -149,3 +149,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-27 follow-up. Rob reports his elbow felt good and continues to improve. Keep curls and extensions at 15 lb for now. Reassess after another comfortable session including setup and recovery. Rob expects no back pain from the 30 lb hip thrusts. Check December 28 response before repeating this load. No additional sets reported.
 
 - 2026-12-27 Workout B completed with 26 sets including two farmer carries. Added 5 x 12 bodyweight squats, 2 x 16 bird dogs with five-count holds and 3 x 12 dead bugs with three-count pauses. Repeat these targets next A if recovered. No increase in volume. Hip thrust load remains conditional on next-day back comfort.
+
+- 2026-12-28 recovery day. Bodyweight squats 5 x 12, bird dogs 3 x 16 with five-count holds and dead bugs 2 x 12 with three-count pauses. Keep the extra bird dog set optional. For Workout A aim for 5 x 12 squats, 2 x 16 bird dogs and 3 x 12 paused dead bugs if recovered. Check back comfort before repeating 30 lb hip thrusts.
