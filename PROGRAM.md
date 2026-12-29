@@ -1,10 +1,10 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-28. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2026-12-29. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-27 (B). Last core work: 2026-12-28. Last standalone core session: 2026-12-28. Last program review: 2026-12-28.
+Last A/B strength workout reflected in the baseline: 2026-12-29 (A). Last core work: 2026-12-28. Last standalone core session: 2026-12-28. Last program review: 2026-12-29.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B logged December 27. Next full workout is A.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 29. Next full workout is B.
 
 Push-ups are optional outside A/B. Aim for 2 x 8 with 1–2 clean reps in reserve and allow recovery before pressing.
 
@@ -12,11 +12,11 @@ Push-ups are optional outside A/B. Aim for 2 x 8 with 1–2 clean reps in reserv
 
 | Weighted exercise | Working weight (lb) | Working sets |
 | --- | ---: | --- |
-| Flat dumbbell bench press | 40 | Aim for 3 x 10–12 (12 each if controlled); stop at two if recovery or form warrants |
+| Flat dumbbell bench press | 40 baseline, 35 precaution | Return to 40 only if elbow is comfortable through recovery and setup. Use 35 if preferred and pain-free. Aim for 3 x 10–12 (12 each if controlled); stop at two if recovery or form warrants |
 | Chest-supported dumbbell row | 52.5 | Repeat 3 x 10–12 if strict and comfortable for elbow and grip. Use 50 if needed. |
 | Seated dumbbell shoulder press, back supported | 30 | 2 x 8–12 |
 | Seated hammer curl | 22.5 baseline; temporarily 15 if pain-free | 1–2 x 10–15 at 15; omit if painful |
-| Seated dumbbell lateral raise | 12.5 working target | 2 x 10–12 at 12.5 if controlled; 10 lb fallback |
+| Seated dumbbell lateral raise | 12.5 baseline, temporarily paused | Suspected left elbow trigger. Omit pending recovery. Optional chest-supported reverse fly 10 lb for 2 x 15 if recovered and comfortable. |
 | Dumbbell shrug | 25 baseline, 30 conditional | Repeat 30 for 2 x 12–15 only if last session was comfortable and shake-free. Otherwise use 25 if comfortable. Use a brief gentle squeeze and stop if shaking returns. |
 | Hip thrust (A trial) | 30 total | Warm up with 12 bodyweight reps. If comfortable, repeat 2 x 12–15 at 30 lb total. Otherwise use 20 if comfortable or omit. |
 | Suitcase carry | 40 baseline; conditional 45 | 45 lb x 2 x 45 sec each side if controlled and symptom-free; otherwise 40 lb x 45–60 sec |
@@ -38,6 +38,8 @@ Dumbbell shrugs are now an established Workout A exercise at the user's request 
 Chest-supported rows replace the previously planned dumbbell pullovers as the current working baseline: rows were performed instead on November 27 and December 1. Pullovers remain an unconfirmed alternative, not a completed movement. Three incline press sets and shared row sets at current loads reflect the completed December 14 and 18 B sessions. These are working targets inferred from the completed log, not a claim that every adjustment was explicitly approved as permanent.
 
 ## Both routines and recovery-day core
+
+- Hip thrusts: repeat the slightly farther-forward foot placement that improved glute engagement on December 29. Aim for roughly vertical shins at the top and keep the lower back neutral.
 
 - Bodyweight squats: 4–5 x 12 as the baseline; six sets completed on December 6 as part of the interspersed-squat experiment. Do not automatically increase baseline volume.
 - Dead bugs: For the three-count bottom pause trial, aim for 3 x 12 with steady lumbar position and normal breathing. For regular reps aim for 12/16/20 total alternating repetitions if form, recovery and back comfort remain good; 3 x 12–16 or 2 x 12 fallback if needed. December 12 completed 12/16/20 (48 total reps versus prior usual 24); do not automatically double the baseline. Up to 20 reps on a set only if controlled, with lumbar position maintained and no discomfort. Follow-up reported the last dead bug set felt good; exact effort and form not reported. December 13 repeated 12/16/20 (48 total); retain the current target range and do not increase volume yet. Follow-up: felt good; final few reps tough but good form; slightly winded with recovery in about 10 seconds. No specific back symptom assessment reported.
@@ -155,3 +157,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-28 follow-up. Rob reports his back feels great with no issues the day after 30 lb total hip thrusts for 2 x 15. Repeat 30 lb total next A if the warm-up feels comfortable. Keep A provisional and B unchanged.
 
 - 2026-12-28 session update. Third set of 12 dead bugs with three-count pauses and two sets of 15 glute bridges with five-count holds bring the day to 13 sets and 174 reps. Keep bridges optional and leave Workout A targets unchanged, subject to recovery.
+
+- 2026-12-29 Workout A. 18 working sets counting carries by round. Bench 35 x 12/12/15 moderate as an elbow precaution. Rows 52.5 x 3 x 12 repeated, effort unreported. Shoulder press 30 x 12/12 easy-moderate. Hammer curls 15 and shrugs 30 each easy for 15/15. Retain loads pending elbow and shrug feedback. Reverse flyes 10 x 15/15 easy as a temporary substitution. Hip thrusts 30 total x 15/15 easy and less challenging with the shift toward glutes. Repeat 30 next B if back remains comfortable. Suitcase carries 45 x 2 x 45 sec interpreted per side. Next B retain incline 35 and rows 52.5 for 3 x 10–12, reverse flyes 12.5 if recovered, arm work at 15 if pain-free and farmer carries at 45 as above. No core or squat results reported yet.
