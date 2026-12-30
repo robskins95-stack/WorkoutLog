@@ -2,7 +2,7 @@
 
 Established 2026-11-27; refreshed 2026-12-29. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-29 (A). Last core work: 2026-12-28. Last standalone core session: 2026-12-28. Last program review: 2026-12-29.
+Last A/B strength workout reflected in the baseline: 2026-12-29 (A). Last core work: 2026-12-29. Last standalone core session: 2026-12-28. Last program review: 2026-12-29.
 
 Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 29. Next full workout is B.
 
@@ -158,4 +158,4 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 
 - 2026-12-28 session update. Third set of 12 dead bugs with three-count pauses and two sets of 15 glute bridges with five-count holds bring the day to 13 sets and 174 reps. Keep bridges optional and leave Workout A targets unchanged, subject to recovery.
 
-- 2026-12-29 Workout A. 18 working sets counting carries by round. Bench 35 x 12/12/15 moderate as an elbow precaution. Rows 52.5 x 3 x 12 repeated, effort unreported. Shoulder press 30 x 12/12 easy-moderate. Hammer curls 15 and shrugs 30 each easy for 15/15. Retain loads pending elbow and shrug feedback. Reverse flyes 10 x 15/15 easy as a temporary substitution. Hip thrusts 30 total x 15/15 easy and less challenging with the shift toward glutes. Repeat 30 next B if back remains comfortable. Suitcase carries 45 x 2 x 45 sec interpreted per side. Next B retain incline 35 and rows 52.5 for 3 x 10–12, reverse flyes 12.5 if recovered, arm work at 15 if pain-free and farmer carries at 45 as above. No core or squat results reported yet.
+- 2026-12-29 Workout A. 18 weighted sets counting carries by round. Bench 35 x 12/12/15 moderate as an elbow precaution. Rows 52.5 x 3 x 12 repeated, effort unreported. Shoulder press 30 x 12/12 easy-moderate. Hammer curls 15 and shrugs 30 each easy for 15/15. Retain loads pending elbow and shrug feedback. Reverse flyes 10 x 15/15 easy as a temporary substitution. Hip thrusts 30 total x 15/15 easy and less challenging with the shift toward glutes. Repeat 30 next B if back remains comfortable. Suitcase carries 45 x 2 x 45 sec interpreted per side. Next B retain incline 35 and rows 52.5 for 3 x 10–12, reverse flyes 12.5 if recovered, arm work at 15 if pain-free and farmer carries at 45 as above. Added 5 x 12 bodyweight squats, 3 x 16 bird dogs with five-count holds and 3 x 12 dead bugs with three-count pauses. Session total 29 sets counting carries by round. Next B keep 5 x 12 squats, 2 x 16 bird dogs with an optional third set if steady and recovered, and 3 x 12 paused dead bugs. No further volume increase.
