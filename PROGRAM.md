@@ -1,10 +1,15 @@
 # Full-body dumbbell training program (A/B)
 
-Established 2026-11-27; refreshed 2026-12-29. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
+Established 2026-11-27; refreshed 2027-01-01. This is a living training prescription and the authoritative baseline for every workout day, not a record of completed workouts.
 
-Last A/B strength workout reflected in the baseline: 2026-12-29 (A). Last core work: 2026-12-29. Last standalone core session: 2026-12-28. Last program review: 2026-12-29.
+Last A/B strength workout reflected in the baseline: 2027-01-01 (B). Last core work: 2026-12-29. Last standalone core session: 2026-12-28. Last program review: 2027-01-01.
 
-Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout A logged December 29. Next full workout is B.
+Alternate A and B on strength-training days, usually leaving at least one recovery day between sessions. Determine the next routine from the latest actual entries in sets.csv, not a hard-coded date. Workout B logged January 1. Next full workout is A.
+
+### January 1 adjustments for the next sessions
+
+- While left elbow discomfort persists, skip curls and extensions. Keep lateral raises paused. For A use 35 lb flat press for 3 x 10–12 if comfortable. Only use the listed upper-body loads if setup and movement are pain-free. Try 50 lb rows if needed or omit if uncomfortable. Keep other upper-body targets steady.
+- For the next hip thrust session, if the back stayed comfortable after January 1 and 12 unweighted reps feel good, try 35 lb total for 10–12 reps, then 30 lb total for 12–15. Otherwise stay at 30 if comfortable. This trial takes precedence over the table for one session.
 
 Push-ups are optional outside A/B. Aim for 2 x 8 with 1–2 clean reps in reserve and allow recovery before pressing.
 
@@ -159,3 +164,5 @@ Chest-supported rows replace the previously planned dumbbell pullovers as the cu
 - 2026-12-28 session update. Third set of 12 dead bugs with three-count pauses and two sets of 15 glute bridges with five-count holds bring the day to 13 sets and 174 reps. Keep bridges optional and leave Workout A targets unchanged, subject to recovery.
 
 - 2026-12-29 Workout A. 18 weighted sets counting carries by round. Bench 35 x 12/12/15 moderate as an elbow precaution. Rows 52.5 x 3 x 12 repeated, effort unreported. Shoulder press 30 x 12/12 easy-moderate. Hammer curls 15 and shrugs 30 each easy for 15/15. Retain loads pending elbow and shrug feedback. Reverse flyes 10 x 15/15 easy as a temporary substitution. Hip thrusts 30 total x 15/15 easy and less challenging with the shift toward glutes. Repeat 30 next B if back remains comfortable. Suitcase carries 45 x 2 x 45 sec interpreted per side. Next B retain incline 35 and rows 52.5 for 3 x 10–12, reverse flyes 12.5 if recovered, arm work at 15 if pain-free and farmer carries at 45 as above. Added 5 x 12 bodyweight squats, 3 x 16 bird dogs with five-count holds and 3 x 12 dead bugs with three-count pauses. Session total 29 sets counting carries by round. Next B keep 5 x 12 squats, 2 x 16 bird dogs with an optional third set if steady and recovered, and 3 x 12 paused dead bugs. No further volume increase.
+
+- 2027-01-01 Workout B. 16 weighted sets including two carries. Incline at 35 lb improved from 12/12/11 to 3 x 12 at moderate effort. Repeat next B. Rows 52.5 lb 3 x 12 moderate. Reverse flyes 12.5 lb and extensions 15 lb each 2 x 15 easy to moderate. Standing hammer curls skipped. Some elbow discomfort before training, response during and after unknown. Hip thrusts 30 lb total 2 x 15 easy for the second consecutive session. Farmer carries 45 lb 2 x 60 seconds moderate. Bonus shrugs 30 lb 2 x 15 easy, no permanent B addition. No core or squat results reported.
